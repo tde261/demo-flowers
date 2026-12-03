@@ -1,0 +1,2164 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mr.FLо — доставка цветов в Казани | Букеты и розы</title>
+  <meta name="description" content="Mr.FLо — цветочная студия в Казани. Авторские букеты, розы от 100 ₽/шт, доставка джентльменом в белых перчатках. Фото перед отправкой, бонусная программа." />
+  <meta name="theme-color" content="#FAF8F5" />
+  <meta property="og:title" content="Mr.FLо — доставка цветов в Казани" />
+  <meta property="og:description" content="Авторские букеты, розы от 100 ₽/шт, доставка по Казани. Фото перед отправкой." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='32' fill='%234A5D4E'/%3E%3Ctext x='32' y='44' font-family='Georgia' font-size='32' fill='%23FAF8F5' text-anchor='middle'%3EM%3C/text%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            cream: '#FAF8F5',
+            bone: '#F1ECE4',
+            sand: '#EFE9DF',
+            ink: '#1C1C1C',
+            olive: { DEFAULT: '#4A5D4E', dark: '#39483D', light: '#6C7F70' },
+            muted: '#7B756C',
+            line: '#E6DFD4'
+          },
+          fontFamily: {
+            serif: ['Lora', 'Georgia', 'serif'],
+            sans: ['Manrope', 'ui-sans-serif', 'system-ui', 'sans-serif']
+          },
+          boxShadow: {
+            soft: '0 30px 70px -46px rgba(28, 28, 28, .45)',
+            card: '0 34px 70px -46px rgba(28, 28, 28, .32)'
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    :root {
+      --bg: #FAF8F5;
+      --ink: #1C1C1C;
+      --olive: #4A5D4E;
+      --olive-dark: #39483D;
+      --line: #E6DFD4;
+      --muted: #7B756C;
+      --sand: #EFE9DF;
+      --cream: #F5F0E8;
+    }
+
+    * { -webkit-tap-highlight-color: transparent; }
+    html { scroll-behavior: smooth; scroll-padding-top: 96px; }
+    body {
+      background: var(--bg);
+      color: var(--ink);
+      font-family: 'Manrope', ui-sans-serif, system-ui, sans-serif;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+    body::after {
+      content: "";
+      position: fixed;
+      inset: 0;
+      z-index: 300;
+      pointer-events: none;
+      opacity: .018;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+    }
+    body.is-locked { overflow: hidden; }
+
+    ::selection { background: var(--olive); color: var(--bg); }
+    ::-webkit-scrollbar { width: 10px; height: 10px; }
+    ::-webkit-scrollbar-track { background: #F1ECE4; }
+    ::-webkit-scrollbar-thumb { background: #C9C0B4; border-radius: 999px; border: 3px solid #F1ECE4; }
+    ::-webkit-scrollbar-thumb:hover { background: #AFA596; }
+
+    :focus-visible { outline: 2px solid var(--olive); outline-offset: 3px; }
+
+    .font-serif { font-family: 'Lora', Georgia, serif; }
+    .h1 {
+      font-family: 'Lora', Georgia, serif;
+      font-weight: 500;
+      font-size: clamp(2.75rem, 5.4vw, 5.15rem);
+      line-height: .99;
+      letter-spacing: -.018em;
+    }
+    .h2 {
+      font-family: 'Lora', Georgia, serif;
+      font-weight: 500;
+      font-size: clamp(2rem, 3.8vw, 3.4rem);
+      line-height: 1.06;
+      letter-spacing: -.012em;
+    }
+    .h3 {
+      font-family: 'Lora', Georgia, serif;
+      font-weight: 500;
+      font-size: clamp(1.5rem, 2vw, 2rem);
+      line-height: 1.12;
+      letter-spacing: -.005em;
+    }
+    .accent { font-style: italic; color: var(--olive); }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: .7rem;
+      font-size: 10px;
+      font-weight: 600;
+      letter-spacing: .3em;
+      text-transform: uppercase;
+      color: var(--olive);
+    }
+    .eyebrow::before {
+      content: "";
+      width: 26px;
+      height: 1px;
+      background: currentColor;
+      opacity: .65;
+    }
+    .eyebrow-light { color: rgba(250, 248, 245, .62); }
+    .stars { letter-spacing: .14em; color: var(--olive); font-size: 11px; line-height: 1; }
+
+    .btn-primary, .btn-outline, .btn-cream {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: .6rem;
+      min-height: 52px;
+      padding: 0 1.45rem;
+      border-radius: 999px;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: .11em;
+      text-transform: uppercase;
+      transition: background .25s ease, color .25s ease, border-color .25s ease, transform .25s ease, box-shadow .25s ease;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+    .btn-primary { background: var(--ink); color: var(--bg); border: 1px solid var(--ink); }
+    .btn-primary:hover { background: var(--olive); border-color: var(--olive); transform: translateY(-1px); box-shadow: 0 14px 30px -18px rgba(74, 93, 78, .75); }
+    .btn-outline { background: transparent; color: var(--ink); border: 1px solid rgba(28, 28, 28, .22); }
+    .btn-outline:hover { background: rgba(74, 93, 78, .06); border-color: var(--olive); color: var(--olive); }
+    .btn-cream { background: var(--bg); color: var(--ink); border: 1px solid var(--bg); }
+    .btn-cream:hover { background: #fff; border-color: #fff; transform: translateY(-1px); box-shadow: 0 16px 34px -18px rgba(0, 0, 0, .4); }
+    .btn-primary:disabled, .btn-cream:disabled { opacity: .65; cursor: wait; transform: none; }
+
+    #siteHeader {
+      background: rgba(250, 248, 245, .82);
+      -webkit-backdrop-filter: blur(18px) saturate(145%);
+      backdrop-filter: blur(18px) saturate(145%);
+      border-bottom: 1px solid rgba(230, 223, 212, .72);
+      transition: background .3s ease, box-shadow .3s ease;
+    }
+    #siteHeader.is-scrolled {
+      background: rgba(250, 248, 245, .8);
+      box-shadow: 0 16px 34px -30px rgba(28, 28, 28, .48);
+    }
+    .nav-link { position: relative; padding: .45rem 0; color: #45423C; transition: color .2s ease; }
+    .nav-link::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 100%;
+      bottom: 0;
+      height: 1px;
+      background: var(--olive);
+      transition: right .3s ease;
+    }
+    .nav-link:hover { color: var(--olive); }
+    .nav-link:hover::after { right: 0; }
+
+    .hero-glow {
+      background:
+        radial-gradient(56% 52% at 78% 38%, rgba(74, 93, 78, .12) 0%, rgba(250, 248, 245, 0) 70%),
+        radial-gradient(42% 40% at 4% 72%, rgba(216, 202, 184, .32) 0%, rgba(250, 248, 245, 0) 72%);
+    }
+    .animate-spin-slow { animation: spinSlow 30s linear infinite; }
+    @keyframes spinSlow { to { transform: rotate(360deg); } }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity .85s cubic-bezier(.2, .7, .2, 1), transform .85s cubic-bezier(.2, .7, .2, 1);
+      transition-delay: var(--delay, 0ms);
+    }
+    .reveal.is-visible { opacity: 1; transform: none; }
+
+    .filter-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: .55rem;
+      height: 42px;
+      padding: 0 1.1rem;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      background: rgba(255, 255, 255, .55);
+      font-size: 12px;
+      font-weight: 500;
+      color: #5C5850;
+      transition: all .25s ease;
+      cursor: pointer;
+    }
+    .filter-btn .count { font-size: 10px; color: #9A9388; transition: color .25s ease; }
+    .filter-btn:hover { border-color: #CFC6B8; color: var(--ink); }
+    .filter-btn.is-active { background: var(--ink); border-color: var(--ink); color: var(--bg); }
+    .filter-btn.is-active .count { color: rgba(250, 248, 245, .55); }
+
+    .product-card {
+      transition: border-color .35s ease, box-shadow .35s ease;
+    }
+    .product-card:hover { border-color: rgba(74, 93, 78, .3); box-shadow: 0 30px 55px -44px rgba(28, 28, 28, .45); }
+    .product-card .size-btn {
+      min-width: 35px;
+      height: 35px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--muted);
+      transition: background .2s ease, color .2s ease;
+    }
+    .product-card .size-btn:hover { color: var(--ink); }
+    .product-card .size-btn.is-active { background: var(--ink); color: var(--bg); }
+    .add-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: .45rem;
+      min-height: 40px;
+      min-width: 116px;
+      padding: 0 .95rem;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      font-size: 10px;
+      font-weight: 600;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      transition: all .25s ease;
+      cursor: pointer;
+    }
+    .add-btn:hover { background: var(--ink); border-color: var(--ink); color: var(--bg); }
+    .add-btn.is-added { background: var(--olive); border-color: var(--olive); color: #fff; }
+    .price-pop { animation: pricePop .35s ease; }
+    @keyframes pricePop {
+      0% { opacity: .2; transform: translateY(4px); }
+      100% { opacity: 1; transform: none; }
+    }
+
+    .qv-size {
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: .62rem .58rem;
+      text-align: left;
+      background: #fff;
+      transition: all .2s ease;
+      cursor: pointer;
+    }
+    .qv-size .sz { display: block; font-size: 9px; letter-spacing: .16em; color: var(--muted); text-transform: uppercase; }
+    .qv-size .pr { display: block; margin-top: 2px; font-size: 11px; font-weight: 600; }
+    .qv-size:hover { border-color: #C9C0B4; }
+    .qv-size.is-active { border-color: var(--olive); background: rgba(74, 93, 78, .06); box-shadow: inset 0 0 0 1px var(--olive); }
+
+    #cartRoot { visibility: hidden; transition: visibility .48s; }
+    #cartRoot.is-open { visibility: visible; }
+    #cartBackdrop { opacity: 0; transition: opacity .4s ease; }
+    #cartRoot.is-open #cartBackdrop { opacity: 1; }
+    #cartDrawer { transform: translateX(102%); transition: transform .48s cubic-bezier(.22, .8, .24, 1); }
+    #cartRoot.is-open #cartDrawer { transform: translateX(0); }
+
+    #quickView { visibility: hidden; opacity: 0; transition: opacity .28s ease, visibility .28s; }
+    #quickView.is-open { visibility: visible; opacity: 1; }
+    #quickView .qv-panel { opacity: 0; transform: translateY(18px); transition: opacity .28s ease, transform .3s ease; }
+    #quickView.is-open .qv-panel { opacity: 1; transform: none; }
+
+    #mobileMenu { visibility: hidden; opacity: 0; transition: opacity .3s ease, visibility .3s; }
+    #mobileMenu.is-open { visibility: visible; opacity: 1; }
+    #mobileMenu .menu-panel { transform: translateY(-12px); transition: transform .38s cubic-bezier(.2, .8, .2, 1); }
+    #mobileMenu.is-open .menu-panel { transform: none; }
+
+    .check-box {
+      display: grid;
+      place-items: center;
+      width: 20px;
+      height: 20px;
+      border: 1px solid #CFC6B8;
+      border-radius: 5px;
+      background: #fff;
+      color: #fff;
+      transition: all .2s ease;
+      flex: 0 0 auto;
+    }
+    .check-box svg { opacity: 0; transition: opacity .2s ease; }
+    input:checked + .check-box { background: var(--olive); border-color: var(--olive); }
+    input:checked + .check-box svg { opacity: 1; }
+
+    .progress-track { height: 3px; border-radius: 999px; background: var(--line); overflow: hidden; }
+    .progress-fill { height: 100%; background: var(--olive); border-radius: 999px; transition: width .45s ease; }
+
+    .spinner {
+      display: inline-block;
+      width: 14px;
+      height: 14px;
+      border: 2px solid rgba(255, 255, 255, .35);
+      border-top-color: #fff;
+      border-radius: 50%;
+      animation: spin .7s linear infinite;
+    }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    @keyframes countPop {
+      0% { transform: scale(.65); }
+      55% { transform: scale(1.18); }
+      100% { transform: scale(1); }
+    }
+    .count-pop { animation: countPop .35s ease; }
+
+    .success-ring {
+      width: 86px;
+      height: 86px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      background: rgba(74, 93, 78, .08);
+      border: 1px solid rgba(74, 93, 78, .18);
+    }
+    .success-check path {
+      stroke-dasharray: 42;
+      stroke-dashoffset: 42;
+      animation: drawCheck .65s .18s ease forwards;
+    }
+    @keyframes drawCheck { to { stroke-dashoffset: 0; } }
+
+    .quiz-pop { animation: quizPop .4s cubic-bezier(.2, .8, .2, 1); }
+    @keyframes quizPop {
+      0% { opacity: 0; transform: translateY(10px); }
+      100% { opacity: 1; transform: none; }
+    }
+
+    #toast {
+      position: fixed;
+      left: 50%;
+      bottom: 26px;
+      z-index: 150;
+      transform: translate(-50%, 16px);
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity .28s ease, transform .28s ease, visibility .28s;
+      max-width: calc(100vw - 32px);
+    }
+    #toast.is-visible { opacity: 1; visibility: visible; transform: translate(-50%, 0); }
+
+    @media (max-width: 380px) {
+      .btn-primary, .btn-outline, .btn-cream { padding: 0 1.1rem; font-size: 10px; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after {
+        animation-duration: .001ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: .001ms !important;
+      }
+      .reveal { opacity: 1 !important; transform: none !important; }
+    }
+  </style>
+</head>
+
+<body class="antialiased">
+  <a href="#catalog" class="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-[400] focus:rounded-full focus:bg-ink focus:px-5 focus:py-3 focus:text-xs focus:text-cream">Перейти к каталогу</a>
+
+  <!-- ===== HEADER ===== -->
+    <header id="siteHeader" class="fixed inset-x-0 top-0 z-50">
+    <div class="mx-auto max-w-[1440px] px-5 sm:px-8 lg:px-12">
+      <div class="flex h-[72px] items-center justify-between gap-4">
+        <a href="#home" class="group flex items-baseline gap-2" aria-label="Mr.FLо — на главную">
+          <span class="font-serif text-[27px] leading-none tracking-[0.12em]">Mr.FLо</span>
+          <span class="hidden text-[9px] uppercase tracking-[0.28em] text-muted transition-colors group-hover:text-olive sm:inline">Казань</span>
+        </a>
+
+        <nav class="hidden items-center gap-8 text-[14px] font-medium lg:flex" aria-label="Основная навигация">
+          <a class="nav-link" href="#catalog">Каталог</a>
+          <a class="nav-link" href="#quiz">Подбор</a>
+          <a class="nav-link" href="#about">О студии</a>
+          <a class="nav-link" href="#delivery">Доставка</a>
+          <a class="nav-link" href="#contacts">Контакты</a>
+        </nav>
+
+        <div class="flex items-center gap-2 sm:gap-3">
+          <span class="hidden items-center gap-2 rounded-full border border-line bg-white/60 px-3.5 py-2 text-[10px] font-semibold uppercase tracking-[0.12em] text-olive md:inline-flex">
+            <span class="relative flex h-1.5 w-1.5">
+              <span class="absolute inline-flex h-full w-full animate-ping rounded-full bg-olive opacity-60"></span>
+              <span class="relative inline-flex h-1.5 w-1.5 rounded-full bg-olive"></span>
+            </span>
+            Доставка по Казани
+          </span>
+
+          <a href="tel:+79172640913" class="hidden text-[13px] font-medium text-ink/75 transition-colors hover:text-olive xl:inline">+7 917 264-09-13</a>
+
+          <button type="button" class="relative grid h-10 w-10 place-items-center rounded-full border border-transparent transition-colors hover:border-line hover:bg-white/70" data-open-cart aria-label="Открыть корзину">
+            <i data-lucide="shopping-bag" class="h-[19px] w-[19px]"></i>
+            <span id="cartCount" class="absolute -right-0.5 -top-0.5 hidden h-[18px] min-w-[18px] grid place-items-center rounded-full bg-olive px-1 text-[9px] font-bold leading-none text-cream" aria-live="polite">0</span>
+          </button>
+
+          <button type="button" id="burgerBtn" class="grid h-10 w-10 place-items-center rounded-full border border-transparent transition-colors hover:border-line hover:bg-white/70 lg:hidden" data-open-menu aria-label="Открыть меню" aria-expanded="false">
+            <i data-lucide="menu" class="h-5 w-5"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="pt-[72px]">
+    <!-- ===== HERO ===== -->
+    <section id="home" class="relative overflow-hidden hero-glow">
+      <div class="pointer-events-none absolute -right-48 top-6 h-[620px] w-[620px] rounded-full border border-olive/10"></div>
+      <div class="pointer-events-none absolute -left-52 bottom-0 h-[460px] w-[460px] rounded-full bg-olive/[0.045] blur-3xl"></div>
+      <div class="pointer-events-none absolute right-[38%] top-24 hidden h-px w-28 bg-line lg:block"></div>
+
+      <div class="relative mx-auto max-w-[1440px] px-5 pb-16 pt-10 sm:px-8 sm:pt-14 lg:px-12 lg:pb-24 lg:pt-20">
+        <div class="grid items-center gap-12 lg:grid-cols-12 lg:gap-8">
+           <div class="relative z-10 lg:col-span-6 xl:col-span-6">
+            <p class="eyebrow reveal">Казань · цветочная студия Mr.FLо</p>
+            <h1 class="h1 reveal mt-6" style="--delay:80ms">
+              Букеты, которые <span class="accent">говорят</span><br class="hidden sm:block" />
+              без слов.
+            </h1>
+            <p class="reveal mt-7 max-w-[470px] text-[14px] leading-[1.85] text-muted sm:text-[15px]" style="--delay:160ms">
+              Авторские композиции из сезонных цветов. Собираем вручную в нашей студии на Баки Урманче и привозим по Казани — с открыткой и фотографией перед отправкой. Доставляем джентльменом в деловом костюме и белых перчатках.
+            </p>
+
+            <div class="reveal mt-9 flex flex-col gap-3 sm:flex-row" style="--delay:240ms">
+              <a href="#catalog" class="btn-primary">
+                Смотреть каталог
+                <i data-lucide="arrow-right" class="h-4 w-4"></i>
+              </a>
+              <button type="button" class="btn-outline" data-open-quiz>
+                Подобрать за 30 секунд
+              </button>
+            </div>
+
+            <div class="reveal mt-11 grid max-w-[450px] grid-cols-3 gap-4" style="--delay:320ms">
+              <div>
+                <div class="flex items-center gap-2">
+                  <span class="font-serif text-[27px] leading-none">5.0</span>
+                  <span class="stars">★★★★★</span>
+                </div>
+                <p class="mt-1.5 text-[9px] font-semibold uppercase tracking-[0.16em] text-muted">Яндекс Карты · 129 отзывов</p>
+              </div>
+              <div class="border-l border-line pl-4">
+                <p class="font-serif text-[27px] leading-none">100<span class="ml-0.5 text-[15px]">₽</span></p>
+                <p class="mt-1.5 text-[9px] font-semibold uppercase tracking-[0.16em] text-muted">розы от, за штуку</p>
+              </div>
+              <div class="border-l border-line pl-4">
+                <p class="font-serif text-[27px] leading-none">3<span class="ml-0.5 text-[15px]">адреса</span></p>
+                <p class="mt-1.5 text-[9px] font-semibold uppercase tracking-[0.16em] text-muted">в Казани</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="relative lg:col-span-6 xl:col-span-6">
+            <div class="reveal relative mx-auto w-full max-w-[480px]" style="--delay:140ms">
+              <div class="absolute inset-0 translate-x-3 translate-y-3 rounded-b-[26px] rounded-t-[240px] border border-olive/20 sm:translate-x-4 sm:translate-y-4"></div>
+
+              <div class="relative overflow-hidden rounded-b-[26px] rounded-t-[240px] bg-sand shadow-soft">
+                <img src="images/1.jpg">
+                <div class="pointer-events-none absolute inset-0 bg-gradient-to-t from-ink/35 via-transparent to-transparent"></div>
+               <p class="absolute bottom-5 left-1/2 -translate-x-1/2 whitespace-nowrap text-[9px] uppercase tracking-[0.32em] text-white/85">MR.FLО · КАЗАНЬ</p>
+              </div>
+
+              <div class="absolute -right-3 top-12 hidden h-28 w-28 place-items-center rounded-full border border-line bg-cream/90 shadow-sm backdrop-blur sm:grid lg:-right-8">
+                <svg class="absolute inset-0 h-full w-full animate-spin-slow" viewBox="0 0 100 100" aria-hidden="true">
+                  <defs>
+                    <path id="stampPath" d="M 50,50 m -36,0 a 36,36 0 1,1 72,0 a 36,36 0 1,1 -72,0" />
+                  </defs>
+                  <text fill="#4A5D4E" font-size="7.1" font-weight="600" letter-spacing="2.1" text-transform="uppercase">
+                    <textPath href="#stampPath" startOffset="0">FRESH FLOWERS · KAZAN · MR.FLO · </textPath>
+                  </text>
+                </svg>
+                <i data-lucide="flower" class="h-6 w-6 text-olive"></i>
+              </div>
+
+              <div class="absolute -bottom-5 -left-3 flex items-center gap-3 rounded-2xl border border-line bg-white/95 px-4 py-3 shadow-card backdrop-blur sm:-left-7 sm:px-5">
+                <div class="grid h-10 w-10 place-items-center rounded-full bg-olive/10">
+                  <i data-lucide="leaf" class="h-[18px] w-[18px] text-olive"></i>
+                </div>
+                <div>
+                  <p class="text-[9px] font-semibold uppercase tracking-[0.18em] text-muted">Свежесть</p>
+                  <p class="mt-0.5 font-serif text-[22px] leading-none">до 7 дней</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== TRUST BAR ===== -->
+      <section class="border-y border-line bg-white/45">
+      <div class="mx-auto max-w-[1440px] px-5 sm:px-8 lg:px-12">
+        <div class="grid grid-cols-2 gap-x-5 gap-y-6 py-6 lg:grid-cols-4 lg:py-7">
+          <div class="flex items-start gap-3">
+            <div class="grid h-9 w-9 shrink-0 place-items-center rounded-full border border-line bg-white"><i data-lucide="truck" class="h-4 w-4 text-olive"></i></div>
+            <div><p class="text-[12px] font-semibold">Доставка по Казани</p><p class="mt-0.5 text-[10px] leading-relaxed text-muted">джентльмен в белых перчатках</p></div>
+          </div>
+          <div class="flex items-start gap-3">
+            <div class="grid h-9 w-9 shrink-0 place-items-center rounded-full border border-line bg-white"><i data-lucide="camera" class="h-4 w-4 text-olive"></i></div>
+            <div><p class="text-[12px] font-semibold">Фото перед отправкой</p><p class="mt-0.5 text-[10px] leading-relaxed text-muted">покажем ваш букет</p></div>
+          </div>
+          <div class="flex items-start gap-3">
+            <div class="grid h-9 w-9 shrink-0 place-items-center rounded-full border border-line bg-white"><i data-lucide="gift" class="h-4 w-4 text-olive"></i></div>
+            <div><p class="text-[12px] font-semibold">Открытка в подарок</p><p class="mt-0.5 text-[10px] leading-relaxed text-muted">напишем от руки</p></div>
+          </div>
+          <div class="flex items-start gap-3">
+            <div class="grid h-9 w-9 shrink-0 place-items-center rounded-full border border-line bg-white"><i data-lucide="badge-percent" class="h-4 w-4 text-olive"></i></div>
+            <div><p class="text-[12px] font-semibold">Розы от 100 ₽</p><p class="mt-0.5 text-[10px] leading-relaxed text-muted">бонусная программа</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CATALOG ===== -->
+    <section id="catalog" class="relative py-20 lg:py-28">
+      <div class="mx-auto max-w-[1440px] px-5 sm:px-8 lg:px-12">
+        <div class="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
+          <div class="reveal">
+            <p class="eyebrow">Каталог</p>
+            <h2 class="h2 mt-5">Выберите <span class="accent">свой</span> букет</h2>
+          </div>
+          <p class="reveal max-w-[370px] text-[13px] leading-[1.8] text-muted" style="--delay:80ms">
+            Восемь композиций, собранных для этого сезона. Каждая — про настроение, а не про количество цветов. Размер и состав можно посмотреть в карточке.
+          </p>
+        </div>
+
+        <div id="filters" class="reveal mt-10 flex flex-wrap gap-2" style="--delay:120ms" role="group" aria-label="Фильтр каталога"></div>
+
+        <div id="catalogGrid" class="mt-8 grid gap-5 sm:grid-cols-2 xl:grid-cols-4"></div>
+
+        <div class="mt-11 flex flex-col items-center justify-center gap-3 text-center">
+          <p class="text-[12px] text-muted">Не нашли подходящий букет?</p>
+          <button type="button" class="group inline-flex items-center gap-2 border-b border-ink/30 pb-1 text-[11px] font-semibold uppercase tracking-[0.12em] transition-colors hover:border-olive hover:text-olive" data-open-quiz>
+            Соберём индивидуально
+            <i data-lucide="arrow-up-right" class="h-3.5 w-3.5 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5"></i>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== QUIZ ===== -->
+    <section id="quiz" class="relative overflow-hidden bg-bone py-20 lg:py-28">
+      <div class="pointer-events-none absolute -left-36 -top-36 h-[420px] w-[420px] rounded-full border border-olive/10"></div>
+      <div class="pointer-events-none absolute -bottom-44 right-0 h-[520px] w-[520px] rounded-full bg-olive/[0.055] blur-3xl"></div>
+
+      <div class="relative mx-auto max-w-[1440px] px-5 sm:px-8 lg:px-12">
+        <div class="grid items-center gap-10 lg:grid-cols-12 lg:gap-14">
+          <div class="lg:col-span-5">
+            <p class="eyebrow reveal">Подбор букета</p>
+            <h2 class="h2 reveal mt-5" style="--delay:60ms">Подобрать букет <span class="accent">за 30 секунд</span></h2>
+            <p class="reveal mt-6 max-w-[380px] text-[14px] leading-[1.85] text-muted" style="--delay:120ms">
+              Три спокойных вопроса — и мы предложим композицию, которая подойдёт поводу, настроению и бюджету. Без регистрации и лишних шагов.
+            </p>
+
+            <div class="reveal mt-8 flex items-center gap-3" style="--delay:180ms">
+              <div class="flex -space-x-2.5">
+                <span class="grid h-9 w-9 place-items-center overflow-hidden rounded-full border-2 border-bone bg-sand">
+                  <img data-avatar="krem" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="" class="h-full w-full object-cover" loading="lazy" />
+                </span>
+                <span class="grid h-9 w-9 place-items-center overflow-hidden rounded-full border-2 border-bone bg-sand">
+                  <img data-avatar="bordo" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="" class="h-full w-full object-cover" loading="lazy" />
+                </span>
+                <span class="grid h-9 w-9 place-items-center overflow-hidden rounded-full border-2 border-bone bg-sand">
+                  <img data-avatar="rozovyy-kvarts" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="" class="h-full w-full object-cover" loading="lazy" />
+                </span>
+              </div>
+              <p class="text-[11px] leading-relaxed text-muted">Уже помогли выбрать<br /><span class="font-semibold text-ink">1 200+ букетов</span></p>
+            </div>
+
+            <div class="reveal mt-9 border-t border-line pt-5" style="--delay:220ms">
+              <p class="font-serif text-[21px] italic leading-snug text-ink/80">«Хороший букет — это не про количество. Это про точность.»</p>
+              <p class="mt-2 text-[10px] uppercase tracking-[0.18em] text-muted">Анна Соколова, флорист</p>
+            </div>
+          </div>
+
+          <div class="lg:col-span-7">
+            <div id="quizCard" class="reveal relative min-h-[430px] rounded-[24px] border border-white bg-cream p-6 shadow-soft sm:p-8 lg:p-9" style="--delay:120ms" aria-live="polite"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ABOUT ===== -->
+    <section id="about" class="relative py-20 lg:py-28">
+      <div class="mx-auto max-w-[1440px] px-5 sm:px-8 lg:px-12">
+        <div class="grid items-center gap-14 lg:grid-cols-12 lg:gap-16">
+          <div class="reveal relative mb-10 lg:col-span-6 lg:mb-0">
+            <div class="absolute -inset-3 rounded-[24px] border border-olive/15 sm:-inset-4"></div>
+            <div class="relative overflow-hidden rounded-[18px] bg-sand">
+              <img src="images/10.jpg" alt="Студия Mr.FLо в Казани">
+              <div class="pointer-events-none absolute inset-0 bg-gradient-to-t from-ink/15 via-transparent to-transparent"></div>
+              <div class="absolute bottom-4 left-4 rounded-full border border-white/30 bg-ink/35 px-3 py-1.5 text-[9px] uppercase tracking-[0.18em] text-white/90 backdrop-blur">Студия · Баки Урманче, 8</div>
+            </div>
+
+            <a href="https://yandex.ru/maps/?text=Казань%2C%20улица%20Баки%20Урманче%2C%208" target="_blank" rel="noopener noreferrer" class="absolute -bottom-8 right-3 w-[226px] rounded-2xl border border-line bg-white p-4 shadow-card transition-shadow hover:shadow-lg sm:-right-7 sm:p-5" aria-label="Открыть отзывы на Яндекс Картах">
+              <div class="flex items-end justify-between gap-3">
+                <div>
+                  <div class="flex items-center gap-2">
+                    <span class="font-serif text-[38px] leading-none">5.0</span>
+                    <span class="stars text-[12px]">★★★★★</span>
+                  </div>
+                  <p class="mt-2 text-[10px] uppercase tracking-[0.12em] text-muted">129 отзывов</p>
+                </div>
+                <span class="grid h-8 w-8 place-items-center rounded-full bg-[#FC3F1D]/10">
+                  <i data-lucide="map-pin" class="h-4 w-4 text-[#FC3F1D]"></i>
+                </span>
+              </div>
+              <p class="mt-3 border-t border-line pt-2.5 text-[11px] font-medium">Яндекс Карты <span class="float-right text-muted">→</span></p>
+            </a>
+          </div>
+
+          <div class="lg:col-span-6">
+            <p class="eyebrow reveal">О студии</p>
+            <h2 class="h2 reveal mt-5" style="--delay:60ms">Цветы <span class="accent">без суеты</span></h2>
+            <div class="reveal mt-6 space-y-4 text-[14px] leading-[1.85] text-muted" style="--delay:120ms">
+              <p>
+                Mr.FLо — цветочная студия в Казани. Мы верим, что букет не обязан быть громким: иногда достаточно нескольких стеблей, правильного света и внимания к деталям.
+              </p>
+              <p>
+                Работаем с сезонными цветами из проверенных теплиц, собираем каждый букет вручную и фотографируем перед отправкой. Доставляем не просто курьером, а джентльменом в деловом костюме и белых перчатках — чтобы удивить.
+              </p>
+            </div>
+
+            <div class="reveal mt-7 grid gap-3 sm:grid-cols-2" style="--delay:180ms">
+              <div class="flex items-start gap-2.5 text-[12px] leading-relaxed">
+                <span class="mt-0.5 grid h-5 w-5 shrink-0 place-items-center rounded-full bg-olive/10"><i data-lucide="check" class="h-3 w-3 text-olive"></i></span>
+                Собственная студия в Казани
+              </div>
+              <div class="flex items-start gap-2.5 text-[12px] leading-relaxed">
+                <span class="mt-0.5 grid h-5 w-5 shrink-0 place-items-center rounded-full bg-olive/10"><i data-lucide="check" class="h-3 w-3 text-olive"></i></span>
+                Срезаем и собираем в день доставки
+              </div>
+              <div class="flex items-start gap-2.5 text-[12px] leading-relaxed">
+                <span class="mt-0.5 grid h-5 w-5 shrink-0 place-items-center rounded-full bg-olive/10"><i data-lucide="check" class="h-3 w-3 text-olive"></i></span>
+                Фотография букета перед отправкой
+              </div>
+              <div class="flex items-start gap-2.5 text-[12px] leading-relaxed">
+                <span class="mt-0.5 grid h-5 w-5 shrink-0 place-items-center rounded-full bg-olive/10"><i data-lucide="check" class="h-3 w-3 text-olive"></i></span>
+                Курьер-джентльмен в белых перчатках
+              </div>
+            </div>
+
+            <div class="reveal mt-8 flex items-end justify-between gap-4 border-t border-line pt-6" style="--delay:220ms">
+              <div>
+                <p class="font-serif text-[24px] italic leading-none">Mr.FLо</p>
+                <p class="mt-1.5 text-[9px] uppercase tracking-[0.2em] text-muted">Цветочная студия · Казань</p>
+              </div>
+              <p class="text-right text-[10px] uppercase leading-relaxed tracking-[0.14em] text-muted">С любовью<br />к деталям</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="reveal mt-16 grid grid-cols-3 divide-x divide-line border-y border-line py-7 lg:mt-20">
+          <div class="px-2 text-center sm:px-6">
+            <p class="font-serif text-[34px] leading-none sm:text-[42px]">3 <span class="text-[18px] sm:text-[22px]">адреса</span></p>
+            <p class="mt-2 text-[9px] uppercase tracking-[0.18em] text-muted sm:text-[10px]">в Казани</p>
+          </div>
+          <div class="px-2 text-center sm:px-6">
+            <p class="font-serif text-[34px] leading-none sm:text-[42px]">10 200<span class="text-[18px] sm:text-[22px]">+</span></p>
+            <p class="mt-2 text-[9px] uppercase tracking-[0.18em] text-muted sm:text-[10px]">подписчиков ВКонтакте</p>
+          </div>
+          <div class="px-2 text-center sm:px-6">
+            <p class="font-serif text-[34px] leading-none sm:text-[42px]">5.0</p>
+            <p class="mt-2 text-[9px] uppercase tracking-[0.18em] text-muted sm:text-[10px]">рейтинг · 129 отзывов</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== REVIEWS ===== -->
+    <section class="border-y border-line bg-white/45 py-20 lg:py-24">
+      <div class="mx-auto max-w-[1440px] px-5 sm:px-8 lg:px-12">
+        <div class="flex flex-col gap-5 sm:flex-row sm:items-end sm:justify-between">
+          <div class="reveal">
+            <p class="eyebrow">Отзывы</p>
+            <h2 class="h2 mt-5">Нас <span class="accent">рекомендуют</span></h2>
+          </div>
+          <div class="reveal flex items-center gap-3" style="--delay:80ms">
+            <span class="font-serif text-[34px] leading-none">5.0</span>
+            <div>
+              <div class="stars text-[12px]">★★★★★</div>
+              <p class="mt-1 text-[10px] uppercase tracking-[0.12em] text-muted">129 отзывов на Яндекс Картах</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="mt-9 grid gap-4 md:grid-cols-3">
+          <figure class="reveal rounded-[18px] border border-line bg-white p-6">
+            <div class="stars">★★★★★</div>
+            <blockquote class="mt-4 font-serif text-[21px] leading-[1.35] text-ink/90">«Отличный магазин. Огромный выбор, адекватные цены. Собрали заказ очень быстро, курьер приехал раньше назначенного времени.»</blockquote>
+            <figcaption class="mt-6 flex items-center justify-between border-t border-line pt-4">
+              <span class="text-[12px] font-semibold">Мирас</span>
+              <span class="flex items-center gap-1 text-[10px] text-muted"><i data-lucide="check" class="h-3 w-3 text-olive"></i> Яндекс Карты</span>
+            </figcaption>
+          </figure>
+          <figure class="reveal rounded-[18px] border border-line bg-white p-6" style="--delay:80ms">
+            <div class="stars">★★★★★</div>
+            <blockquote class="mt-4 font-serif text-[21px] leading-[1.35] text-ink/90">«Прислали огромный букет роз — 1 метр длиной, 31 штука. Очень красиво, такого я ещё не видела.»</blockquote>
+            <figcaption class="mt-6 flex items-center justify-between border-t border-line pt-4">
+              <span class="text-[12px] font-semibold">Гульзада</span>
+              <span class="flex items-center gap-1 text-[10px] text-muted"><i data-lucide="check" class="h-3 w-3 text-olive"></i> Яндекс Карты</span>
+            </figcaption>
+          </figure>
+          <figure class="reveal rounded-[18px] border border-line bg-white p-6" style="--delay:160ms">
+            <div class="stars">★★★★★</div>
+            <blockquote class="mt-4 font-serif text-[21px] leading-[1.35] text-ink/90">«Меня встретил замечательный мужчина, очень вежливый, помог с выбором. Осталась очень довольна.»</blockquote>
+            <figcaption class="mt-6 flex items-center justify-between border-t border-line pt-4">
+              <span class="text-[12px] font-semibold">Полина</span>
+              <span class="flex items-center gap-1 text-[10px] text-muted"><i data-lucide="check" class="h-3 w-3 text-olive"></i> Яндекс Карты</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== DELIVERY ===== -->
+    <section id="delivery" class="relative overflow-hidden bg-olive py-20 text-cream lg:py-28">
+      <div class="pointer-events-none absolute -right-44 -top-52 h-[560px] w-[560px] rounded-full border border-white/10"></div>
+      <div class="pointer-events-none absolute -bottom-64 -left-40 h-[520px] w-[520px] rounded-full bg-white/[0.035] blur-2xl"></div>
+
+      <div class="relative mx-auto max-w-[1440px] px-5 sm:px-8 lg:px-12">
+        <div class="grid gap-12 lg:grid-cols-12 lg:gap-16">
+          <div class="lg:col-span-5">
+            <p class="eyebrow eyebrow-light reveal">Доставка</p>
+            <h2 class="h2 reveal mt-5 text-cream" style="--delay:60ms">Доставка по Казани — <span class="italic text-cream/90">с безупречным стилем</span></h2>
+            <p class="reveal mt-6 max-w-[390px] text-[14px] leading-[1.85] text-cream/65" style="--delay:120ms">
+              Курьер-джентльмен в деловом костюме и белых перчатках. Бережная упаковка и фотография букета перед отправкой. Привезём в удобное время — или анонимно, если это сюрприз.
+            </p>
+
+            <div class="reveal mt-8 space-y-3" style="--delay:180ms">
+              <div class="flex items-center gap-3 text-[12px] text-cream/80"><i data-lucide="map-pin" class="h-4 w-4 text-cream/50"></i> По Казани — от 300 ₽</div>
+              <div class="flex items-center gap-3 text-[12px] text-cream/80"><i data-lucide="truck" class="h-4 w-4 text-cream/50"></i> Бесплатно при заказе от 10 000 ₽</div>
+              <div class="flex items-center gap-3 text-[12px] text-cream/80"><i data-lucide="clock" class="h-4 w-4 text-cream/50"></i> Пн–пт 12:00–22:00, сб–вс 13:30–22:00</div>
+            </div>
+
+            <a href="#catalog" class="btn-cream reveal mt-9" style="--delay:240ms">
+              Выбрать букет
+              <i data-lucide="arrow-right" class="h-4 w-4"></i>
+            </a>
+          </div>
+
+          <div class="lg:col-span-7">
+            <div class="border-t border-white/15">
+              <div class="reveal grid grid-cols-[auto_1fr] gap-5 border-b border-white/15 py-5" style="--delay:60ms">
+                <div class="flex h-11 w-11 items-center justify-center rounded-full border border-white/20 bg-white/5"><i data-lucide="mouse-pointer-click" class="h-5 w-5 text-cream/80"></i></div>
+                <div>
+                  <div class="flex items-baseline gap-3"><span class="font-serif text-[13px] text-cream/45">01</span><h3 class="font-serif text-[24px] leading-none">Выбираете букет</h3></div>
+                  <p class="mt-2 max-w-[470px] text-[12px] leading-relaxed text-cream/60">В каталоге или с помощью подбора. Добавьте открытку и пожелания — мы напишем её от руки.</p>
+                </div>
+              </div>
+              <div class="reveal grid grid-cols-[auto_1fr] gap-5 border-b border-white/15 py-5" style="--delay:110ms">
+                <div class="flex h-11 w-11 items-center justify-center rounded-full border border-white/20 bg-white/5"><i data-lucide="scissors" class="h-5 w-5 text-cream/80"></i></div>
+                <div>
+                  <div class="flex items-baseline gap-3"><span class="font-serif text-[13px] text-cream/45">02</span><h3 class="font-serif text-[24px] leading-none">Собираем и фотографируем</h3></div>
+                  <p class="mt-2 max-w-[470px] text-[12px] leading-relaxed text-cream/60">Флорист собирает композицию в день доставки и присылает фото перед отправкой.</p>
+                </div>
+              </div>
+              <div class="reveal grid grid-cols-[auto_1fr] gap-5 border-b border-white/15 py-5" style="--delay:160ms">
+                <div class="flex h-11 w-11 items-center justify-center rounded-full border border-white/20 bg-white/5"><i data-lucide="truck" class="h-5 w-5 text-cream/80"></i></div>
+                <div>
+                  <div class="flex items-baseline gap-3"><span class="font-serif text-[13px] text-cream/45">03</span><h3 class="font-serif text-[24px] leading-none">Курьер выезжает</h3></div>
+                  <p class="mt-2 max-w-[470px] text-[12px] leading-relaxed text-cream/60">Доставляем по Казани — курьер-джентльмен в костюме и белых перчатках. Можно анонимно.</p>
+                </div>
+              </div>
+              <div class="reveal grid grid-cols-[auto_1fr] gap-5 py-5" style="--delay:210ms">
+                <div class="flex h-11 w-11 items-center justify-center rounded-full border border-white/20 bg-white/5"><i data-lucide="gift" class="h-5 w-5 text-cream/80"></i></div>
+                <div>
+                  <div class="flex items-baseline gap-3"><span class="font-serif text-[13px] text-cream/45">04</span><h3 class="font-serif text-[24px] leading-none">Вы получаете букет</h3></div>
+                  <p class="mt-2 max-w-[470px] text-[12px] leading-relaxed text-cream/60">В фирменной упаковке, с открыткой и короткими рекомендациями по уходу.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+    <!-- ===== FOOTER ===== -->
+  <footer id="contacts" class="bg-ink text-cream">
+    <div class="mx-auto max-w-[1440px] px-5 sm:px-8 lg:px-12">
+      <div class="grid gap-8 border-b border-white/10 py-14 lg:grid-cols-2 lg:items-center lg:py-16">
+        <div class="reveal">
+          <p class="eyebrow eyebrow-light">Сегодня</p>
+          <h2 class="h2 mt-4 text-cream">Нужен букет <span class="italic text-cream/75">сегодня?</span></h2>
+        </div>
+        <div class="reveal lg:justify-self-end" style="--delay:80ms">
+          <p class="max-w-[410px] text-[13px] leading-[1.8] text-cream/60">
+            Соберём и привезём по Казани. Напишите пожелания — подберём цветы под настроение и повод.
+          </p>
+          <div class="mt-6 flex flex-col gap-3 sm:flex-row">
+            <a href="#catalog" class="btn-cream">Выбрать букет <i data-lucide="arrow-right" class="h-4 w-4"></i></a>
+            <a href="tel:+79172640913" class="btn-outline !border-white/20 !text-cream hover:!border-white/40 hover:!bg-white/10 hover:!text-cream">
+              <i data-lucide="phone" class="h-4 w-4"></i> Позвонить
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid gap-10 py-14 lg:grid-cols-12 lg:gap-8">
+        <div class="lg:col-span-5">
+          <a href="#home" class="inline-flex items-baseline gap-2" aria-label="Mr.FLо — на главную">
+            <span class="font-serif text-[34px] leading-none tracking-[0.12em]">Mr.FLо</span>
+            <span class="text-[9px] uppercase tracking-[0.28em] text-cream/45">Казань</span>
+          </a>
+          <p class="mt-5 max-w-[330px] text-[12px] leading-[1.8] text-cream/55">
+            Mr.FLо — цветочная студия в Казани. Авторские букеты, розы от 100 ₽/шт и доставка джентльменом в белых перчатках.
+          </p>
+          <div class="mt-6 flex items-center gap-2.5">
+            <a href="https://t.me/Mrfloflowers" target="_blank" rel="noopener noreferrer" class="grid h-10 w-10 place-items-center rounded-full border border-white/15 text-cream/70 transition-colors hover:border-cream/40 hover:bg-white/10 hover:text-cream" aria-label="Telegram">
+              <i data-lucide="send" class="h-4 w-4"></i>
+            </a>
+            <a href="https://wa.me/79172640913" target="_blank" rel="noopener noreferrer" class="grid h-10 w-10 place-items-center rounded-full border border-white/15 text-cream/70 transition-colors hover:border-cream/40 hover:bg-white/10 hover:text-cream" aria-label="WhatsApp">
+              <i data-lucide="message-circle" class="h-4 w-4"></i>
+            </a>
+            <a href="https://vk.me/mrflokzn" target="_blank" rel="noopener noreferrer" class="grid h-10 w-10 place-items-center rounded-full border border-white/15 text-[10px] font-semibold tracking-wide text-cream/70 transition-colors hover:border-cream/40 hover:bg-white/10 hover:text-cream" aria-label="VK">VK</a>
+          </div>
+        </div>
+
+        <div class="lg:col-span-2">
+          <p class="text-[9px] font-semibold uppercase tracking-[0.22em] text-cream/35">Навигация</p>
+          <nav class="mt-5 flex flex-col gap-3 text-[12px] text-cream/65" aria-label="Навигация в подвале">
+            <a href="#catalog" class="transition-colors hover:text-cream">Каталог</a>
+            <a href="#quiz" class="transition-colors hover:text-cream">Подбор букета</a>
+            <a href="#about" class="transition-colors hover:text-cream">О студии</a>
+            <a href="#delivery" class="transition-colors hover:text-cream">Доставка</a>
+            <a href="#contacts" class="transition-colors hover:text-cream">Контакты</a>
+          </nav>
+        </div>
+
+        <div class="lg:col-span-2">
+          <p class="text-[9px] font-semibold uppercase tracking-[0.22em] text-cream/35">Покупателям</p>
+          <div class="mt-5 flex flex-col gap-3 text-[12px] text-cream/65">
+            <span>Оплата картой и СБП</span>
+            <span>Доставка и самовывоз</span>
+            <span>Уход за цветами</span>
+            <span>Корпоративным клиентам</span>
+          </div>
+        </div>
+
+        <div class="lg:col-span-3">
+          <p class="text-[9px] font-semibold uppercase tracking-[0.22em] text-cream/35">Контакты</p>
+          <div class="mt-5 space-y-4 text-[12px] leading-relaxed text-cream/65">
+            <p class="flex items-start gap-2.5"><i data-lucide="map-pin" class="mt-0.5 h-4 w-4 shrink-0 text-cream/40"></i><span>Казань, ул. Баки Урманче, 8<br /><span class="text-[10px] text-cream/40">подъезд 1 · м. Проспект Победы</span></span></p>
+            <p class="flex items-center gap-2.5"><i data-lucide="phone" class="h-4 w-4 shrink-0 text-cream/40"></i><a href="tel:+79172640913" class="transition-colors hover:text-cream">+7 917 264-09-13</a></p>
+            <p class="flex items-center gap-2.5"><i data-lucide="send" class="h-4 w-4 shrink-0 text-cream/40"></i><a href="https://t.me/Mrfloflowers" target="_blank" rel="noopener noreferrer" class="transition-colors hover:text-cream">Telegram: @Mrfloflowers</a></p>
+            <p class="flex items-center gap-2.5"><i data-lucide="clock" class="h-4 w-4 shrink-0 text-cream/40"></i>Пн–пт 12:00–22:00, сб–вс 13:30–22:00</p>
+            <a href="https://yandex.ru/maps/?rtext=~Казань%2C%20улица%20Баки%20Урманче%2C%208&rtt=auto" target="_blank" rel="noopener noreferrer" class="mt-2 inline-flex items-center gap-2 rounded-full border border-white/20 px-4 py-2.5 text-[10px] font-semibold uppercase tracking-[0.1em] text-cream/80 transition-colors hover:border-cream/40 hover:bg-white/10 hover:text-cream">
+              <i data-lucide="navigation" class="h-3.5 w-3.5"></i>
+              Маршрут в Яндекс Картах
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="flex flex-col gap-3 border-t border-white/10 py-6 text-[9px] leading-relaxed tracking-[0.04em] text-cream/35 sm:flex-row sm:items-center sm:justify-between">
+        <p>© 2026 Mr.FLо · Казань</p>
+        <div class="flex flex-wrap items-center gap-x-5 gap-y-2">
+          <span>Политика конфиденциальности</span>
+          <span>Фото: Mr.FLо</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+
+    <!-- ===== CART DRAWER ===== -->
+  <div id="cartRoot" class="fixed inset-0 z-[90]" aria-hidden="true">
+    <div id="cartBackdrop" class="absolute inset-0 bg-ink/50" data-close-cart></div>
+    <aside id="cartDrawer" class="absolute right-0 top-0 h-full w-full max-w-[470px] bg-cream shadow-2xl" role="dialog" aria-modal="true" aria-labelledby="cartTitle">
+      <div class="flex h-full flex-col">
+        <div class="flex items-start justify-between gap-4 border-b border-line px-6 py-5">
+          <div>
+            <p class="text-[9px] font-semibold uppercase tracking-[0.22em] text-muted">Ваш заказ</p>
+            <h2 id="cartTitle" class="mt-1 font-serif text-[30px] leading-none">Корзина <span id="cartTitleCount" class="text-[17px] text-muted"></span></h2>
+          </div>
+          <button type="button" class="grid h-10 w-10 place-items-center rounded-full border border-line bg-white/70 transition-colors hover:bg-white" data-close-cart aria-label="Закрыть корзину">
+            <i data-lucide="x" class="h-5 w-5"></i>
+          </button>
+        </div>
+        <div id="cartBody" class="flex-1 overflow-y-auto px-6"></div>
+        <div id="cartFooter" class="hidden border-t border-line bg-cream px-6 py-5"></div>
+      </div>
+    </aside>
+  </div>
+  
+
+  <!-- ===== QUICK VIEW ===== -->
+  <div id="quickView" class="fixed inset-0 z-[95]" aria-hidden="true">
+    <div class="absolute inset-0 bg-ink/55" data-close-quickview></div>
+    <div class="relative flex min-h-full items-end justify-center p-0 sm:items-center sm:p-6">
+      <div id="quickViewPanel" class="qv-panel relative flex h-[94vh] w-full max-w-5xl flex-col overflow-hidden rounded-t-[24px] bg-cream shadow-2xl sm:h-[min(94vh,720px)] sm:rounded-[24px]" role="dialog" aria-modal="true" aria-labelledby="qvTitle"></div>
+    </div>
+  </div>
+
+  <!-- ===== MOBILE MENU ===== -->
+  <div id="mobileMenu" class="fixed inset-0 z-[70] bg-cream" aria-hidden="true">
+    <div class="menu-panel flex h-full flex-col">
+      <div class="flex h-[72px] shrink-0 items-center justify-between border-b border-line px-5">
+        <a href="#home" class="flex items-baseline gap-2" data-menu-link>
+          <span class="font-serif text-[27px] leading-none tracking-[0.18em]">FLORA</span>
+          <span class="text-[9px] uppercase tracking-[0.34em] text-muted">studio</span>
+        </a>
+        <button type="button" class="grid h-10 w-10 place-items-center rounded-full border border-line bg-white/70" data-close-menu aria-label="Закрыть меню">
+          <i data-lucide="x" class="h-5 w-5"></i>
+        </button>
+      </div>
+
+      <div class="flex-1 overflow-y-auto px-6 py-8">
+        <p class="text-[9px] font-semibold uppercase tracking-[0.24em] text-muted">Меню</p>
+        <nav class="mt-5 flex flex-col" aria-label="Мобильная навигация">
+          <a href="#catalog" class="border-b border-line py-4 font-serif text-[34px] leading-none transition-colors hover:text-olive" data-menu-link>Каталог</a>
+          <a href="#quiz" class="border-b border-line py-4 font-serif text-[34px] leading-none transition-colors hover:text-olive" data-menu-link>Подбор букета</a>
+          <a href="#about" class="border-b border-line py-4 font-serif text-[34px] leading-none transition-colors hover:text-olive" data-menu-link>О студии</a>
+          <a href="#delivery" class="border-b border-line py-4 font-serif text-[34px] leading-none transition-colors hover:text-olive" data-menu-link>Доставка</a>
+          <a href="#contacts" class="py-4 font-serif text-[34px] leading-none transition-colors hover:text-olive" data-menu-link>Контакты</a>
+        </nav>
+
+        <div class="mt-7 inline-flex items-center gap-2 rounded-full border border-line bg-white/60 px-3.5 py-2 text-[10px] font-semibold uppercase tracking-[0.12em] text-olive">
+          <span class="h-1.5 w-1.5 rounded-full bg-olive"></span> Доставка за 60 мин
+        </div>
+
+        <div class="mt-8 space-y-3 text-[12px] text-muted">
+          <a href="tel:+74951206060" class="flex items-center gap-3"><i data-lucide="phone" class="h-4 w-4 text-olive"></i>+7 917 264-09-13</a>
+          <p class="flex items-start gap-3"><i data-lucide="map-pin" class="mt-0.5 h-4 w-4 shrink-0 text-olive"></i>Казань, ул. Баки Урманче, 8</p>
+          <p class="flex items-center gap-3"><i data-lucide="clock" class="h-4 w-4 text-olive"></i>Ежедневно, 08:00–23:00</p>
+        </div>
+      </div>
+
+      <div class="shrink-0 border-t border-line p-5">
+        <button type="button" class="btn-primary w-full" data-open-cart>
+          <i data-lucide="shopping-bag" class="h-4 w-4"></i>
+          Корзина
+          <span data-cart-count class="hidden min-w-[18px] rounded-full bg-cream px-1.5 py-0.5 text-[9px] font-bold leading-none text-ink">0</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" role="status" aria-live="polite"></div>
+
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+  <script>
+    (() => {
+      'use strict';
+
+      /* ---------- helpers ---------- */
+      const $ = (selector, root = document) => root.querySelector(selector);
+      const $$ = (selector, root = document) => Array.from(root.querySelectorAll(selector));
+      const el = (id) => document.getElementById(id);
+
+      const fmtNumber = new Intl.NumberFormat('ru-RU');
+      const fmt = (value) => fmtNumber.format(value).replace(/\u00A0/g, ' ') + ' ₽';
+
+      const esc = (value = '') => String(value).replace(/[&<>"']/g, (char) => ({
+        '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+      }[char]));
+
+      const plural = (n, forms) => {
+        const mod10 = n % 10;
+        const mod100 = n % 100;
+        if (mod10 === 1 && mod100 !== 11) return forms[0];
+        if (mod10 >= 2 && mod10 <= 4 && (mod100 < 12 || mod100 > 14)) return forms[1];
+        return forms[2];
+      };
+
+      const cap = (value = '') => value ? value.charAt(0).toUpperCase() + value.slice(1) : value;
+
+      const refreshIcons = () => {
+        if (window.lucide && typeof window.lucide.createIcons === 'function') {
+          try { window.lucide.createIcons(); } catch (error) { /* icons are decorative */ }
+        }
+      };
+
+      const CART_KEY = 'flora-studio-cart-v1';
+      const DELIVERY_FEE = 490;
+      const FREE_DELIVERY = 10000;
+
+      /* ---------- products ---------- */
+      const products = [
+        {
+          id: 'severny-svet',
+          name: 'Северный свет',
+          category: 'Авторские',
+          badge: 'Выбор флориста',
+          short: 'Белые розы, эустома и эвкалипт — прохладный, тихий аккорд.',
+          desc: 'Сдержанный белый букет с прохладной зеленью. Для тех, кто ценит тишину, воздух и точность деталей.',
+          composition: ['Белые розы', 'Эустома', 'Гипсофила', 'Эвкалипт'],
+          price: { S: 8900, M: 10900, L: 13900 },
+          stems: { S: 15, M: 23, L: 31 },
+          img: 'images/2.jpg',
+          alt: 'Белый авторский букет крупным планом'
+        },
+        {
+          id: 'pudrovy-rassvet',
+          name: 'Пудровый рассвет',
+          category: 'Авторские',
+          badge: 'Хит',
+          short: 'Пионы и садовые розы в мягком объёме. Тёплый, почти шёпот.',
+          desc: 'Пудровые пионы и садовые розы в мягком объёме. Букет, который не спорит с пространством, а делает его тише и красивее.',
+          composition: ['Пионы', 'Садовые розы', 'Ранункулюс', 'Эвкалипт'],
+          price: { S: 9500, M: 12500, L: 16500 },
+          stems: { S: 11, M: 17, L: 25 },
+          img: 'images/3.jpg',
+          alt: 'Розовые и кремовые пионы крупным планом'
+        },
+        {
+          id: 'alyy-zhest',
+          name: 'Алый жест',
+          category: 'Авторские',
+          badge: 'Новинка',
+          short: 'Антуриумы и розы в глубоком красном. Выразительный букет без лишних слов.',
+          desc: 'Антуриумы, розы и орхидея в глубоком красном. Для тех, кто говорит прямо и не боится цвета.',
+          composition: ['Антуриумы', 'Розы', 'Орхидея', 'Филодендрон'],
+          price: { S: 11500, M: 14500, L: 18500 },
+          stems: { S: 9, M: 13, L: 19 },
+          img: 'images/4.jpg',
+          alt: 'Букет с антуриумами в чёрной вазе'
+        },
+        {
+          id: 'osenniy-etyud',
+          name: 'Осенний этюд',
+          category: 'Авторские',
+          badge: null,
+          short: 'Хризантемы, сухоцветы и веточки в тёплой осенней гамме.',
+          desc: 'Хризантемы, сухоцветы и веточки в тёплой осенней гамме. Уютный и немного небрежный — как прогулка в конце октября.',
+          composition: ['Хризантемы', 'Сухоцветы', 'Веточки', 'Эвкалипт'],
+          price: { S: 7500, M: 9500, L: 12000 },
+          stems: { S: 13, M: 19, L: 27 },
+          img: 'images/5.jpg',
+          alt: 'Осенний букет хризантем в тёмных тонах'
+        },
+        {
+          id: 'bordo',
+          name: 'Бордо',
+          category: 'Монобукеты',
+          badge: null,
+          short: 'Монобукет из бордовых тюльпанов. Один сорт, одна история.',
+          desc: 'Монобукет из бордовых тюльпанов. Один сорт, одна история — ничего лишнего, только стебли, свет и глубокий цвет.',
+          composition: ['Бордовые тюльпаны', 'Зелень'],
+          price: { S: 6900, M: 8900, L: 11500 },
+          stems: { S: 25, M: 35, L: 51 },
+          img: 'images/6.jpg',
+          alt: 'Букет бордовых тюльпанов в белой вазе'
+        },
+        {
+          id: 'krem',
+          name: 'Крем',
+          category: 'Монобукеты',
+          badge: null,
+          short: 'Кремовые пионы в белой вазе. Монобукет, в котором важна каждая складка лепестка.',
+          desc: 'Кремовые пионы в белой вазе. Монобукет, в котором важна каждая складка лепестка и правильный утренний свет.',
+          composition: ['Кремовые пионы', 'Эвкалипт'],
+          price: { S: 8500, M: 10500, L: 13500 },
+          stems: { S: 9, M: 15, L: 21 },
+          img: 'images/7.jpg',
+          alt: 'Кремовый букет пионов в белой вазе'
+        },
+        {
+          id: 'rozovyy-kvarts',
+          name: 'Розовый кварц',
+          category: 'В коробках',
+          badge: 'Хит',
+          short: 'Розы, гвоздики и эустома в шляпной коробке. Готовый подарок.',
+          desc: 'Розы, гвоздики и эустома в шляпной коробке. Готовый подарок, который не нужно собирать и упаковывать.',
+          composition: ['Розы', 'Гвоздики', 'Эустома', 'Коробка'],
+          price: { S: 12500, M: 15900, L: 19900 },
+          stems: { S: 21, M: 29, L: 41 },
+          img: 'images/8.jpg',
+          alt: 'Розовый букет в подарочной коробке в руках'
+        },
+        {
+          id: 'pudra',
+          name: 'Пудра',
+          category: 'В коробках',
+          badge: null,
+          short: 'Пионы, розы и гортензия в пудровой коробке. Мягкий аккорд для тех, кто любит детали.',
+          desc: 'Пионы, розы и гортензия в пудровой коробке. Мягкий аккорд для тех, кто любит детали и не любит громкие жесты.',
+          composition: ['Пионы', 'Розы', 'Гортензия', 'Коробка'],
+          price: { S: 10900, M: 13900, L: 17500 },
+          stems: { S: 19, M: 27, L: 37 },
+          img: 'images/9.jpg',
+          alt: 'Розовая цветочная коробка с букетом крупным планом'
+        }
+      ];
+
+      const byId = Object.fromEntries(products.map((product) => [product.id, product]));
+      const categories = ['Все', 'Авторские', 'Монобукеты', 'В коробках'];
+
+      /* ---------- quiz ---------- */
+      const quizQuestions = [
+        {
+          key: 'occasion',
+          title: 'Какой повод?',
+          hint: 'Выберите то, что ближе всего.',
+          options: [
+            { value: 'self', label: 'Просто для себя', note: 'Без повода — лучший повод' },
+            { value: 'date', label: 'Свидание', note: 'Тихий жест внимания' },
+            { value: 'birthday', label: 'День рождения', note: 'Хочется запомниться' },
+            { value: 'thanks', label: 'Сказать спасибо', note: 'Коллеге или близкому' }
+          ]
+        },
+        {
+          key: 'mood',
+          title: 'Какое настроение?',
+          hint: 'Можно довериться первому впечатлению.',
+          options: [
+            { value: 'gentle', label: 'Нежное', note: 'Пудровые оттенки и мягкость' },
+            { value: 'bright', label: 'Яркое', note: 'Акцент и характер' },
+            { value: 'calm', label: 'Сдержанное', note: 'Белый, зелёный, воздух' },
+            { value: 'autumn', label: 'Осеннее', note: 'Тёплые сухоцветы и глубина' }
+          ]
+        },
+        {
+          key: 'budget',
+          title: 'На какой бюджет ориентируетесь?',
+          hint: 'Подберём вариант, в котором не придётся экономить на впечатлении.',
+          options: [
+            { value: 'low', label: 'До 8 000 ₽', note: 'Небольшой, но продуманный' },
+            { value: 'mid', label: '8 000–12 000 ₽', note: 'Самый популярный выбор' },
+            { value: 'high', label: 'Без ограничений', note: 'Пусть будет щедро' }
+          ]
+        }
+      ];
+
+      const quizScores = {
+        'severny-svet': {
+          occasion: { self: 1, date: 1, birthday: 1, thanks: 2 },
+          mood: { gentle: 1, calm: 3 },
+          budget: { mid: 1, high: 1 }
+        },
+        'pudrovy-rassvet': {
+          occasion: { self: 1, date: 3, birthday: 1 },
+          mood: { gentle: 3, calm: 1 },
+          budget: { mid: 2, high: 1 }
+        },
+        'alyy-zhest': {
+          occasion: { date: 1, birthday: 3, thanks: 1 },
+          mood: { bright: 3, autumn: 1 },
+          budget: { mid: 1, high: 2 }
+        },
+        'osenniy-etyud': {
+          occasion: { self: 2, date: 1, thanks: 1 },
+          mood: { calm: 1, autumn: 3 },
+          budget: { low: 3, mid: 1 }
+        },
+        'bordo': {
+          occasion: { date: 2, birthday: 1 },
+          mood: { calm: 2, bright: 1, autumn: 1 },
+          budget: { low: 3, mid: 1 }
+        },
+        'krem': {
+          occasion: { self: 3, date: 1, thanks: 1 },
+          mood: { gentle: 3, calm: 2 },
+          budget: { low: 1, mid: 2 }
+        },
+        'rozovyy-kvarts': {
+          occasion: { date: 1, birthday: 3 },
+          mood: { gentle: 2, bright: 2 },
+          budget: { mid: 1, high: 3 }
+        },
+        'pudra': {
+          occasion: { self: 1, birthday: 2, thanks: 2 },
+          mood: { gentle: 2, calm: 1 },
+          budget: { mid: 2, high: 1 }
+        }
+      };
+
+      const budgetLimits = { low: 8000, mid: 12000, high: Infinity };
+
+      /* ---------- state ---------- */
+      function loadCart() {
+        try {
+          const saved = JSON.parse(localStorage.getItem(CART_KEY) || '[]');
+          if (!Array.isArray(saved)) return [];
+          return saved
+            .filter((item) => item && byId[item.id] && ['S', 'M', 'L'].includes(item.size))
+            .map((item) => ({
+              id: item.id,
+              size: item.size,
+              qty: Math.min(9, Math.max(1, parseInt(item.qty, 10) || 1))
+            }));
+        } catch (error) {
+          return [];
+        }
+      }
+
+      const state = {
+        filter: 'Все',
+        cart: loadCart(),
+        postcard: '',
+        anonymous: false,
+        quizStep: 0,
+        quizAnswers: {},
+        quickId: null,
+        quickSize: 'M',
+        cartSuccess: null,
+        checkingOut: false
+      };
+
+      const els = {
+        header: el('siteHeader'),
+        filters: el('filters'),
+        grid: el('catalogGrid'),
+        quizCard: el('quizCard'),
+        cartRoot: el('cartRoot'),
+        cartBody: el('cartBody'),
+        cartFooter: el('cartFooter'),
+        cartTitleCount: el('cartTitleCount'),
+        cartCount: el('cartCount'),
+        quickRoot: el('quickView'),
+        quickPanel: el('quickViewPanel'),
+        menu: el('mobileMenu'),
+        toast: el('toast')
+      };
+
+      /* ---------- cart helpers ---------- */
+      const cartCount = () => state.cart.reduce((sum, item) => sum + item.qty, 0);
+      const itemPrice = (item) => (byId[item.id] ? byId[item.id].price[item.size] : 0);
+      const cartSubtotal = () => state.cart.reduce((sum, item) => sum + itemPrice(item) * item.qty, 0);
+      const deliveryFee = (subtotal = cartSubtotal()) => subtotal >= FREE_DELIVERY || subtotal === 0 ? 0 : DELIVERY_FEE;
+      const cartTotal = () => cartSubtotal() + deliveryFee();
+
+      function persistCart() {
+        try { localStorage.setItem(CART_KEY, JSON.stringify(state.cart)); } catch (error) { /* storage may be unavailable */ }
+      }
+
+      function updateCartBadge(animate = true) {
+        const count = cartCount();
+        if (els.cartCount) {
+          els.cartCount.textContent = count;
+          els.cartCount.classList.toggle('hidden', count === 0);
+          if (animate && count > 0) {
+            els.cartCount.classList.remove('count-pop');
+            void els.cartCount.offsetWidth;
+            els.cartCount.classList.add('count-pop');
+          }
+        }
+        $$('[data-cart-count]').forEach((node) => {
+          node.textContent = count;
+          node.classList.toggle('hidden', count === 0);
+        });
+      }
+
+      function addToCart(id, size = 'M', qty = 1, openDrawer = false) {
+        const product = byId[id];
+        if (!product) return;
+        state.cartSuccess = null;
+        const existing = state.cart.find((item) => item.id === id && item.size === size);
+        if (existing) {
+          existing.qty = Math.min(9, existing.qty + qty);
+        } else {
+          state.cart.push({ id, size, qty: Math.min(9, Math.max(1, qty)) });
+        }
+        persistCart();
+        updateCartBadge();
+        renderCart();
+        if (openDrawer) {
+          openCart();
+          closeQuickView();
+        } else {
+          toast(`${product.name} · размер ${size} — в корзине`);
+        }
+      }
+
+      function removeCartItem(id, size) {
+        state.cart = state.cart.filter((item) => !(item.id === id && item.size === size));
+        persistCart();
+        updateCartBadge();
+        rerenderCartPreservingScroll();
+      }
+
+      function changeQty(id, size, delta) {
+        const item = state.cart.find((entry) => entry.id === id && entry.size === size);
+        if (!item) return;
+        item.qty = Math.min(9, Math.max(1, item.qty + delta));
+        persistCart();
+        updateCartBadge(false);
+        rerenderCartPreservingScroll();
+      }
+
+      /* ---------- catalog ---------- */
+      let revealObserver = null;
+      const cardSizes = {};
+
+      function stemsLabel(count) {
+        return `${count} ${plural(count, ['стебель', 'стебля', 'стеблей'])}`;
+      }
+
+      function observeReveals(root = document) {
+        if (!revealObserver) return;
+        $$('.reveal:not(.is-visible)', root).forEach((node) => revealObserver.observe(node));
+      }
+
+      function renderFilters() {
+        els.filters.innerHTML = categories.map((category) => {
+          const count = category === 'Все' ? products.length : products.filter((product) => product.category === category).length;
+          const active = state.filter === category;
+          return `
+            <button type="button" class="filter-btn ${active ? 'is-active' : ''}" data-filter="${esc(category)}" aria-pressed="${active}">
+              ${esc(category)}
+              <span class="count">${count}</span>
+            </button>`;
+        }).join('');
+      }
+
+      function cardTemplate(product, index) {
+        const size = cardSizes[product.id] || 'M';
+        return `
+          <article class="product-card reveal group flex flex-col rounded-[18px] border border-line bg-white p-3" data-card="${product.id}" style="--delay:${Math.min(index, 6) * 55}ms">
+            <div class="relative overflow-hidden rounded-[13px] bg-sand">
+              <button type="button" class="block w-full" data-quick="${product.id}" aria-label="Быстрый просмотр букета «${esc(product.name)}»">
+                <img
+                  src="${product.img}"
+                  alt="${esc(product.alt)}"
+                  class="aspect-[4/5] w-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.035]"
+                  loading="lazy"
+                />
+              </button>
+              ${product.badge ? `<span class="pointer-events-none absolute left-3 top-3 rounded-full border border-white/40 bg-white/85 px-2.5 py-1 text-[8px] font-semibold uppercase tracking-[0.14em] text-olive backdrop-blur">${esc(product.badge)}</span>` : ''}
+              <span class="pointer-events-none absolute bottom-3 left-3 rounded-full bg-ink/45 px-2.5 py-1.5 text-[8px] font-semibold uppercase tracking-[0.12em] text-white/90 opacity-0 backdrop-blur transition-opacity duration-300 group-hover:opacity-100">Быстрый просмотр</span>
+            </div>
+
+            <div class="flex flex-1 flex-col px-1 pb-0.5 pt-4">
+              <div class="flex items-start justify-between gap-2">
+                <div>
+                  <p class="text-[8px] font-semibold uppercase tracking-[0.18em] text-muted">${esc(product.category)}</p>
+                  <h3 class="mt-1.5 font-serif text-[24px] leading-none">${esc(product.name)}</h3>
+                </div>
+                <span class="mt-0.5 shrink-0 text-right text-[9px] leading-tight text-muted" data-stems>${stemsLabel(product.stems[size])}</span>
+              </div>
+              <p class="mt-2.5 text-[11px] leading-[1.65] text-muted">${esc(product.short)}</p>
+
+              <div class="mt-3 flex items-center gap-1" role="group" aria-label="Размер букета «${esc(product.name)}»">
+                ${['S', 'M', 'L'].map((value) => `
+                  <button type="button" class="size-btn ${value === size ? 'is-active' : ''}" data-card-size="${value}" aria-pressed="${value === size}">${value}</button>
+                `).join('')}
+              </div>
+
+              <div class="mt-4 flex items-end justify-between gap-2 border-t border-line pt-3">
+                <div>
+                  <p class="text-[8px] uppercase tracking-[0.16em] text-muted">Цена</p>
+                  <p class="mt-0.5 text-[15px] font-semibold leading-none" data-price>${fmt(product.price[size])}</p>
+                </div>
+                <button type="button" class="add-btn" data-add="${product.id}">
+                  <i data-lucide="shopping-bag" class="h-3.5 w-3.5"></i>
+                  В корзину
+                </button>
+              </div>
+            </div>
+          </article>`;
+      }
+
+      function renderCatalog() {
+        const list = state.filter === 'Все' ? products : products.filter((product) => product.category === state.filter);
+        els.grid.innerHTML = list.map(cardTemplate).join('');
+        refreshIcons();
+        observeReveals(els.grid);
+      }
+
+      function setFilter(category) {
+        if (!categories.includes(category)) return;
+        state.filter = category;
+        renderFilters();
+        renderCatalog();
+      }
+
+      function setCardSize(card, size) {
+        const id = card.getAttribute('data-card');
+        const product = byId[id];
+        if (!product || !product.price[size]) return;
+        cardSizes[id] = size;
+
+        $$('[data-card-size]', card).forEach((button) => {
+          const active = button.getAttribute('data-card-size') === size;
+          button.classList.toggle('is-active', active);
+          button.setAttribute('aria-pressed', String(active));
+        });
+
+        const priceNode = $('[data-price]', card);
+        if (priceNode) {
+          priceNode.textContent = fmt(product.price[size]);
+          priceNode.classList.remove('price-pop');
+          void priceNode.offsetWidth;
+          priceNode.classList.add('price-pop');
+        }
+
+        const stemsNode = $('[data-stems]', card);
+        if (stemsNode) stemsNode.textContent = stemsLabel(product.stems[size]);
+      }
+
+      function flashAdded(button) {
+        if (!button) return;
+        const original = button.innerHTML;
+        button.classList.add('is-added');
+        button.innerHTML = '<i data-lucide="check" class="h-3.5 w-3.5"></i> Добавлено';
+        refreshIcons();
+        window.setTimeout(() => {
+          if (!button.isConnected) return;
+          button.classList.remove('is-added');
+          button.innerHTML = original;
+          refreshIcons();
+        }, 1500);
+      }
+
+      /* ---------- quick view ---------- */
+      function renderQuickView() {
+        const product = byId[state.quickId];
+        if (!product) return;
+        const size = state.quickSize;
+
+        els.quickPanel.innerHTML = `
+          <div class="relative flex min-h-0 flex-1 flex-col sm:grid sm:grid-cols-2">
+            <div class="relative h-[250px] shrink-0 overflow-hidden bg-sand sm:h-full">
+              <img
+                src="${product.img}"
+                alt="${esc(product.alt)}"
+                class="absolute inset-0 h-full w-full object-cover"
+              />
+              <span class="absolute left-4 top-4 rounded-full border border-white/40 bg-white/85 px-3 py-1.5 text-[8px] font-semibold uppercase tracking-[0.16em] text-olive">${esc(product.badge || product.category)}</span>
+              <span class="absolute bottom-4 left-4 flex items-center gap-2 rounded-full bg-ink/40 px-3 py-1.5 text-[8px] uppercase tracking-[0.16em] text-white/90">
+                <i data-lucide="camera" class="h-3 w-3"></i>
+                Фото перед отправкой
+              </span>
+            </div>
+
+            <div class="relative flex min-h-0 flex-1 flex-col overflow-y-auto p-6 sm:p-8 lg:p-9">
+              <p class="eyebrow pr-10">${esc(product.category)}</p>
+              <h2 id="qvTitle" class="mt-3 pr-10 font-serif text-[34px] leading-none">${esc(product.name)}</h2>
+              <p class="mt-3 text-[12px] leading-[1.75] text-muted">${esc(product.desc)}</p>
+
+              <div class="mt-4 flex flex-wrap gap-1.5">
+                ${product.composition.map((item) => `<span class="rounded-full border border-line bg-white/70 px-2.5 py-1 text-[9px] text-muted">${esc(item)}</span>`).join('')}
+              </div>
+
+              <div class="mt-6">
+                <div class="flex items-center justify-between gap-3">
+                  <p class="text-[9px] font-semibold uppercase tracking-[0.18em] text-muted">Размер</p>
+                  <p class="text-[10px] text-muted" data-qv-stems>${stemsLabel(product.stems[size])}</p>
+                </div>
+                <div class="mt-2 grid grid-cols-3 gap-2">
+                  ${['S', 'M', 'L'].map((value) => `
+                    <button type="button" class="qv-size ${value === size ? 'is-active' : ''}" data-qv-size="${value}" aria-pressed="${value === size}">
+                      <span class="sz">Размер ${value}</span>
+                      <span class="pr">${fmt(product.price[value])}</span>
+                    </button>
+                  `).join('')}
+                </div>
+              </div>
+
+              <div class="mt-6 flex items-end justify-between gap-4 border-t border-line pt-5">
+                <div>
+                  <p class="text-[8px] uppercase tracking-[0.18em] text-muted">Стоимость</p>
+                  <p class="mt-1 font-serif text-[28px] leading-none" data-qv-price>${fmt(product.price[size])}</p>
+                </div>
+                <button type="button" class="btn-primary" data-qv-add="${product.id}">
+                  <i data-lucide="shopping-bag" class="h-4 w-4"></i>
+                  В корзину
+                </button>
+              </div>
+
+              <div class="mt-5 grid grid-cols-2 gap-2 text-[10px] text-muted">
+                <span class="flex items-center gap-2"><i data-lucide="clock" class="h-3.5 w-3.5 text-olive"></i>Доставка 60 минут</span>
+                <span class="flex items-center gap-2"><i data-lucide="leaf" class="h-3.5 w-3.5 text-olive"></i>Свежесть до 7 дней</span>
+              </div>
+              <p class="mt-3 text-[9px] leading-relaxed text-muted">Состав может незначительно меняться в зависимости от сезона — сохраним палитру и настроение.</p>
+            </div>
+          </div>
+
+          <button type="button" class="absolute right-4 top-4 z-20 grid h-9 w-9 place-items-center rounded-full border border-line bg-white/90 transition-colors hover:bg-white" data-close-quickview aria-label="Закрыть карточку">
+            <i data-lucide="x" class="h-4 w-4"></i>
+          </button>`;
+
+        refreshIcons();
+      }
+
+      function updateQuickView() {
+        const product = byId[state.quickId];
+        if (!product) return;
+        const size = state.quickSize;
+
+        $$('[data-qv-size]', els.quickPanel).forEach((button) => {
+          const active = button.getAttribute('data-qv-size') === size;
+          button.classList.toggle('is-active', active);
+          button.setAttribute('aria-pressed', String(active));
+        });
+
+        const priceNode = $('[data-qv-price]', els.quickPanel);
+        if (priceNode) {
+          priceNode.textContent = fmt(product.price[size]);
+          priceNode.classList.remove('price-pop');
+          void priceNode.offsetWidth;
+          priceNode.classList.add('price-pop');
+        }
+
+        const stemsNode = $('[data-qv-stems]', els.quickPanel);
+        if (stemsNode) stemsNode.textContent = stemsLabel(product.stems[size]);
+      }
+
+      function openQuickView(id) {
+        if (!byId[id]) return;
+        state.quickId = id;
+        state.quickSize = 'M';
+        renderQuickView();
+        els.quickRoot.classList.add('is-open');
+        els.quickRoot.setAttribute('aria-hidden', 'false');
+        syncBodyLock();
+        window.setTimeout(() => {
+          const closeButton = $('[data-close-quickview]', els.quickPanel);
+          if (closeButton) closeButton.focus({ preventScroll: true });
+        }, 60);
+      }
+
+      function closeQuickView() {
+        if (!els.quickRoot.classList.contains('is-open')) return;
+        els.quickRoot.classList.remove('is-open');
+        els.quickRoot.setAttribute('aria-hidden', 'true');
+        syncBodyLock();
+      }
+
+      /* ---------- cart rendering ---------- */
+      function cartFooterMarkup() {
+        const subtotal = cartSubtotal();
+        const fee = deliveryFee(subtotal);
+        const total = subtotal + fee;
+        const remaining = Math.max(0, FREE_DELIVERY - subtotal);
+        const progress = Math.min(100, Math.round((subtotal / FREE_DELIVERY) * 100));
+
+        return `
+          <div class="space-y-3">
+            <div>
+              <div class="flex items-center justify-between gap-3 text-[9px] font-semibold uppercase tracking-[0.1em]">
+                <span class="${remaining > 0 ? 'text-muted' : 'text-olive'}">${remaining > 0 ? `До бесплатной доставки ${fmt(remaining)}` : 'Доставка бесплатно'}</span>
+                <span class="text-muted">${progress}%</span>
+              </div>
+              <div class="progress-track mt-2"><div class="progress-fill" style="width:${progress}%"></div></div>
+            </div>
+
+            <div class="space-y-1.5 text-[11px]">
+              <div class="flex items-center justify-between gap-3"><span class="text-muted">Букеты</span><span>${fmt(subtotal)}</span></div>
+              <div class="flex items-center justify-between gap-3"><span class="text-muted">Доставка</span><span>${fee ? fmt(fee) : 'Бесплатно'}</span></div>
+            </div>
+
+            <div class="flex items-baseline justify-between gap-3 border-t border-line pt-3">
+              <span class="text-[10px] font-semibold uppercase tracking-[0.16em]">Итого</span>
+              <span class="font-serif text-[28px] leading-none">${fmt(total)}</span>
+            </div>
+
+            <button type="button" class="btn-primary w-full" data-checkout ${state.checkingOut ? 'disabled' : ''}>
+              ${state.checkingOut ? '<span class="spinner"></span> Оформляем…' : 'Оформить заказ'}
+            </button>
+            <p class="text-center text-[9px] leading-relaxed text-muted">Демо-заказ: оплата и доставка не производятся.</p>
+          </div>`;
+      }
+
+      function renderCartEmpty() {
+        els.cartFooter.classList.add('hidden');
+        els.cartBody.innerHTML = `
+          <div class="flex h-full min-h-[430px] flex-col items-center justify-center py-12 text-center">
+            <div class="grid h-16 w-16 place-items-center rounded-full border border-line bg-white">
+              <i data-lucide="shopping-bag" class="h-6 w-6 text-olive/70"></i>
+            </div>
+            <h3 class="mt-5 font-serif text-[28px] leading-none">Пока пусто</h3>
+            <p class="mt-2 max-w-[245px] text-[12px] leading-relaxed text-muted">Выберите букет в каталоге — соберём и привезём за 60 минут.</p>
+            <button type="button" class="btn-primary mt-6" data-cart-continue>Перейти в каталог</button>
+          </div>`;
+        refreshIcons();
+      }
+
+      function renderCartSuccess() {
+        const order = state.cartSuccess;
+        if (!order) return;
+        els.cartFooter.classList.add('hidden');
+        els.cartBody.innerHTML = `
+          <div class="flex h-full min-h-[480px] flex-col items-center justify-center py-8 text-center">
+            <div class="success-ring">
+              <svg viewBox="0 0 24 24" fill="none" stroke="#4A5D4E" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="success-check h-9 w-9" aria-hidden="true">
+                <path d="M20 6 9 17l-5-5" />
+              </svg>
+            </div>
+            <p class="eyebrow mt-6">Заказ оформлен</p>
+            <h3 class="mt-3 font-serif text-[31px] leading-[1.02]">Спасибо, букет<br />уже собирают</h3>
+            <p class="mt-3 max-w-[300px] text-[11px] leading-relaxed text-muted">
+              Мы позвоним в течение 10 минут, чтобы подтвердить адрес и время. Номер заказа <span class="font-semibold text-ink">${esc(order.number)}</span>.
+            </p>
+
+            <div class="mt-6 w-full max-w-[310px] rounded-2xl border border-line bg-white p-4 text-left">
+              <div class="flex items-center justify-between gap-3 text-[11px]"><span class="text-muted">Сумма</span><span class="font-semibold">${fmt(order.total)}</span></div>
+              <div class="mt-2 flex items-center justify-between gap-3 text-[11px]"><span class="text-muted">Доставка</span><span>60 минут</span></div>
+              <div class="mt-2 flex items-center justify-between gap-3 text-[11px]"><span class="text-muted">Анонимно</span><span>${order.anonymous ? 'Да' : 'Нет'}</span></div>
+              ${order.postcard ? `<p class="mt-3 border-t border-line pt-3 font-serif text-[15px] italic leading-snug text-ink/80">«${esc(order.postcard)}»</p>` : ''}
+            </div>
+
+            <button type="button" class="btn-outline mt-6" data-cart-continue>Вернуться в каталог</button>
+            <p class="mt-3 text-[9px] text-muted">Это демонстрационный заказ — оплата не списана.</p>
+          </div>`;
+        refreshIcons();
+      }
+
+      function renderCart() {
+        const count = cartCount();
+        if (els.cartTitleCount) els.cartTitleCount.textContent = count ? `· ${count}` : '';
+
+        if (state.cartSuccess) {
+          renderCartSuccess();
+          return;
+        }
+
+        if (!state.cart.length) {
+          renderCartEmpty();
+          return;
+        }
+
+        els.cartFooter.classList.remove('hidden');
+        els.cartBody.innerHTML = `
+          <div class="pb-4">
+            <p class="flex items-center justify-between gap-3 pb-1 pt-5 text-[9px] font-semibold uppercase tracking-[0.16em] text-muted">
+              <span>${count} ${plural(count, ['букет', 'букета', 'букетов'])}</span>
+              <span>${fmt(cartSubtotal())}</span>
+            </p>
+            <div class="divide-y divide-line">
+              ${state.cart.map((item) => {
+                const product = byId[item.id];
+                const unit = product.price[item.size];
+                return `
+                  <div class="flex gap-3.5 py-4" data-cart-row="${item.id}" data-row-size="${item.size}">
+                    <button type="button" class="h-[92px] w-[74px] shrink-0 overflow-hidden rounded-xl bg-sand" data-quick="${item.id}" aria-label="Посмотреть букет «${esc(product.name)}»">
+                      <img src="${product.img}" alt="${esc(product.alt)}" class="h-full w-full object-cover" loading="lazy" />
+                    </button>
+                    <div class="min-w-0 flex-1">
+                      <div class="flex items-start justify-between gap-2">
+                        <div class="min-w-0">
+                          <h3 class="truncate font-serif text-[19px] leading-none">${esc(product.name)}</h3>
+                          <p class="mt-1.5 text-[9px] uppercase tracking-[0.12em] text-muted">Размер ${item.size} · ${stemsLabel(product.stems[item.size])}</p>
+                        </div>
+                        <button type="button" class="grid h-6 w-6 shrink-0 place-items-center rounded-full text-muted transition-colors hover:bg-white hover:text-ink" data-cart-remove="${item.id}" data-remove-size="${item.size}" aria-label="Удалить букет из корзины">
+                          <i data-lucide="x" class="h-3.5 w-3.5"></i>
+                        </button>
+                      </div>
+                      <div class="mt-3 flex items-center justify-between gap-2">
+                        <div class="inline-flex items-center rounded-full border border-line bg-white">
+                          <button type="button" class="grid h-7 w-7 place-items-center rounded-full text-muted transition-colors hover:text-ink" data-qty-dir="-1" aria-label="Уменьшить количество">
+                            <i data-lucide="minus" class="h-3 w-3"></i>
+                          </button>
+                          <span class="w-6 text-center text-[11px] font-semibold">${item.qty}</span>
+                          <button type="button" class="grid h-7 w-7 place-items-center rounded-full text-muted transition-colors hover:text-ink" data-qty-dir="1" aria-label="Увеличить количество">
+                            <i data-lucide="plus" class="h-3 w-3"></i>
+                          </button>
+                        </div>
+                        <p class="text-[13px] font-semibold">${fmt(unit * item.qty)}</p>
+                      </div>
+                    </div>
+                  </div>`;
+              }).join('')}
+            </div>
+
+            <div class="mt-2 rounded-2xl border border-line bg-white p-4">
+              <label for="postcardText" class="flex items-center justify-between gap-2 text-[10px] font-semibold uppercase tracking-[0.12em]">
+                <span>Открытка в подарок</span>
+                <span class="text-[9px] font-medium normal-case tracking-normal text-muted">бесплатно</span>
+              </label>
+              <textarea id="postcardText" maxlength="180" rows="2" class="mt-2 w-full resize-none rounded-xl border border-line bg-cream/60 px-3 py-2.5 text-[12px] leading-relaxed outline-none transition-colors placeholder:text-muted/60 focus:border-olive" placeholder="Например: Спасибо за этот день. Аня">${esc(state.postcard)}</textarea>
+              <p class="mt-1 text-right text-[9px] text-muted"><span data-postcard-count>${state.postcard.length}</span> / 180</p>
+            </div>
+
+            <label class="mt-3 flex cursor-pointer items-start gap-3 rounded-2xl border border-line bg-white p-4">
+              <input type="checkbox" id="anonymousCheck" class="sr-only" ${state.anonymous ? 'checked' : ''} />
+              <span class="check-box"><i data-lucide="check" class="h-3 w-3"></i></span>
+              <span class="min-w-0">
+                <span class="block text-[12px] font-semibold">Доставить анонимно</span>
+                <span class="mt-0.5 block text-[10px] leading-relaxed text-muted">Получатель не увидит имя отправителя. Курьер не назовёт сумму.</span>
+              </span>
+            </label>
+            <div class="h-5"></div>
+          </div>`;
+
+        els.cartFooter.innerHTML = cartFooterMarkup();
+        refreshIcons();
+      }
+
+      function rerenderCartPreservingScroll() {
+        const scrollTop = els.cartBody.scrollTop;
+        renderCart();
+        els.cartBody.scrollTop = scrollTop;
+      }
+
+      function openCart() {
+        renderCart();
+        els.cartRoot.classList.add('is-open');
+        els.cartRoot.setAttribute('aria-hidden', 'false');
+        syncBodyLock();
+        window.setTimeout(() => {
+          const closeButton = $('button[data-close-cart]', els.cartRoot);
+          if (closeButton) closeButton.focus({ preventScroll: true });
+        }, 80);
+      }
+
+      function closeCart() {
+        if (!els.cartRoot.classList.contains('is-open')) return;
+        els.cartRoot.classList.remove('is-open');
+        els.cartRoot.setAttribute('aria-hidden', 'true');
+        syncBodyLock();
+        if (state.cartSuccess) {
+          window.setTimeout(() => {
+            if (els.cartRoot.classList.contains('is-open')) return;
+            state.cartSuccess = null;
+            renderCart();
+          }, 520);
+        }
+      }
+
+      function checkout() {
+        if (!state.cart.length || state.checkingOut) return;
+        const order = {
+          total: cartTotal(),
+          subtotal: cartSubtotal(),
+          count: cartCount(),
+          postcard: state.postcard.trim(),
+          anonymous: state.anonymous
+        };
+        state.checkingOut = true;
+        renderCart();
+
+        window.setTimeout(() => {
+          state.checkingOut = false;
+          state.cartSuccess = {
+            ...order,
+            number: `FS-${String(Date.now()).slice(-6)}`
+          };
+          state.cart = [];
+          state.postcard = '';
+          state.anonymous = false;
+          persistCart();
+          updateCartBadge();
+          renderCart();
+          toast('Заказ оформлен — мы свяжемся с вами');
+        }, 1200);
+      }
+
+      /* ---------- quiz ---------- */
+      function quizRecommendation() {
+        const budget = state.quizAnswers.budget || 'high';
+        const limit = budgetLimits[budget] ?? Infinity;
+        const affordable = products.filter((product) => product.price.S <= limit);
+        const pool = affordable.length ? affordable : products;
+
+        const ranked = pool.map((product) => {
+          let score = 0;
+          quizQuestions.forEach((question) => {
+            const answer = state.quizAnswers[question.key];
+            const productScores = quizScores[product.id] && quizScores[product.id][question.key];
+            score += (productScores && productScores[answer]) || 0;
+          });
+          return { product, score };
+        }).sort((a, b) => b.score - a.score);
+
+        const product = (ranked[0] || { product: products[0] }).product;
+        const size = product.price.L <= limit ? 'L' : product.price.M <= limit ? 'M' : 'S';
+        return { product, size };
+      }
+
+      function quizAnswerLabels() {
+        return quizQuestions.map((question) => {
+          const selected = question.options.find((option) => option.value === state.quizAnswers[question.key]);
+          return selected ? selected.label : null;
+        }).filter(Boolean);
+      }
+
+      function renderQuiz() {
+        if (state.quizStep >= quizQuestions.length) {
+          renderQuizResult();
+          return;
+        }
+
+        const question = quizQuestions[state.quizStep];
+        const step = state.quizStep;
+        const progress = Math.round(((step + 1) / quizQuestions.length) * 100);
+
+        els.quizCard.innerHTML = `
+          <div class="quiz-pop flex h-full min-h-[370px] flex-col">
+            <div class="flex items-center justify-between gap-4">
+              <p class="eyebrow">Подбор букета</p>
+              <p class="text-[10px] font-semibold uppercase tracking-[0.16em] text-muted">Шаг ${step + 1} <span class="text-line">/</span> ${quizQuestions.length}</p>
+            </div>
+            <div class="progress-track mt-4"><div class="progress-fill" style="width:${progress}%"></div></div>
+
+            <h3 class="mt-6 font-serif text-[30px] leading-[1.05] sm:text-[36px]">${esc(question.title)}</h3>
+            <p class="mt-2 text-[12px] text-muted">${esc(question.hint)}</p>
+
+            <div class="mt-6 grid gap-2.5 sm:grid-cols-2">
+              ${question.options.map((option) => {
+                const selected = state.quizAnswers[question.key] === option.value;
+                return `
+                  <button type="button" class="group flex items-center justify-between gap-3 rounded-2xl border ${selected ? 'border-olive bg-white shadow-sm' : 'border-line bg-white/70'} p-4 text-left transition-all hover:border-olive hover:bg-white" data-quiz-option="${option.value}" aria-pressed="${selected}">
+                    <span class="min-w-0">
+                      <span class="block text-[13px] font-semibold">${esc(option.label)}</span>
+                      <span class="mt-0.5 block text-[10px] text-muted">${esc(option.note)}</span>
+                    </span>
+                    <span class="grid h-7 w-7 shrink-0 place-items-center rounded-full border ${selected ? 'border-olive bg-olive text-white' : 'border-line text-muted'} transition-colors group-hover:border-olive group-hover:bg-olive group-hover:text-white">
+                      <i data-lucide="${selected ? 'check' : 'arrow-right'}" class="h-3.5 w-3.5"></i>
+                    </span>
+                  </button>`;
+              }).join('')}
+            </div>
+
+            <div class="mt-auto flex items-center justify-between gap-3 pt-6">
+              ${step > 0
+                ? `<button type="button" class="inline-flex items-center gap-1.5 text-[10px] font-semibold uppercase tracking-[0.12em] text-muted transition-colors hover:text-olive" data-quiz-back><i data-lucide="arrow-left" class="h-3.5 w-3.5"></i>Назад</button>`
+                : '<span class="text-[10px] text-muted">Три вопроса · 30 секунд</span>'}
+              <p class="text-[10px] text-muted">Без регистрации</p>
+            </div>
+          </div>`;
+
+        refreshIcons();
+      }
+
+      function renderQuizResult() {
+        const { product, size } = quizRecommendation();
+        const labels = quizAnswerLabels();
+
+        els.quizCard.innerHTML = `
+          <div class="quiz-pop flex h-full min-h-[370px] flex-col">
+            <div class="flex flex-wrap items-center justify-between gap-3">
+              <p class="eyebrow">Ваш букет</p>
+              <button type="button" class="inline-flex items-center gap-1.5 text-[10px] font-semibold uppercase tracking-[0.12em] text-muted transition-colors hover:text-olive" data-quiz-restart>
+                <i data-lucide="rotate-ccw" class="h-3.5 w-3.5"></i>
+                Пройти заново
+              </button>
+            </div>
+
+            <div class="mt-5 grid gap-5 sm:grid-cols-[190px_1fr] sm:items-center">
+              <button type="button" class="group relative overflow-hidden rounded-2xl bg-sand" data-quick="${product.id}" aria-label="Посмотреть букет «${esc(product.name)}»">
+                <img
+                  src="${product.img}"
+                  alt="${esc(product.alt)}"
+                  class="aspect-[4/5] w-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.035]"
+                  loading="lazy"
+                />
+                <span class="absolute bottom-2.5 left-2.5 rounded-full bg-ink/45 px-2.5 py-1 text-[8px] font-semibold uppercase tracking-[0.12em] text-white/90 backdrop-blur">${esc(product.badge || 'Рекомендация')}</span>
+              </button>
+
+              <div>
+                <p class="text-[9px] font-semibold uppercase tracking-[0.16em] text-muted">${esc(product.category)} · размер ${size}</p>
+                <h3 class="mt-2 font-serif text-[34px] leading-none">${esc(product.name)}</h3>
+                <p class="mt-3 text-[12px] leading-[1.7] text-muted">${esc(product.short)}</p>
+                <div class="mt-4 flex items-baseline gap-2.5">
+                  <span class="text-[18px] font-semibold">${fmt(product.price[size])}</span>
+                  <span class="text-[10px] text-muted">${stemsLabel(product.stems[size])}</span>
+                </div>
+                <div class="mt-4 flex flex-col gap-2 sm:flex-row">
+                  <button type="button" class="btn-primary" data-quiz-add="${product.id}" data-quiz-size="${size}">
+                    <i data-lucide="shopping-bag" class="h-4 w-4"></i>
+                    В корзину
+                  </button>
+                  <button type="button" class="btn-outline" data-quick="${product.id}">Посмотреть</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="mt-auto flex flex-col gap-2 border-t border-line pt-4 sm:flex-row sm:items-center sm:justify-between">
+              <p class="text-[10px] leading-relaxed text-muted">Подобрали по ответам: <span class="text-ink">${esc(labels.join(' · '))}</span></p>
+              <button type="button" class="group inline-flex shrink-0 items-center gap-1.5 text-[10px] font-semibold uppercase tracking-[0.1em] transition-colors hover:text-olive" data-goto-catalog>
+                Весь каталог
+                <i data-lucide="arrow-up-right" class="h-3.5 w-3.5 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5"></i>
+              </button>
+            </div>
+          </div>`;
+
+        refreshIcons();
+      }
+
+      function chooseQuizOption(value) {
+        const question = quizQuestions[state.quizStep];
+        if (!question) return;
+        state.quizAnswers[question.key] = value;
+        state.quizStep = Math.min(quizQuestions.length, state.quizStep + 1);
+        renderQuiz();
+      }
+
+      function restartQuiz() {
+        state.quizStep = 0;
+        state.quizAnswers = {};
+        renderQuiz();
+      }
+
+      /* ---------- toast, overlays, scroll ---------- */
+      let toastTimer = 0;
+
+      function toast(message) {
+        if (!els.toast) return;
+        els.toast.innerHTML = `
+          <div class="flex items-center gap-3 rounded-full border border-white/10 bg-ink px-5 py-3 text-[11px] font-medium text-cream shadow-2xl">
+            <i data-lucide="check" class="h-4 w-4 shrink-0 text-cream/80"></i>
+            <span>${esc(message)}</span>
+          </div>`;
+        els.toast.classList.add('is-visible');
+        refreshIcons();
+        window.clearTimeout(toastTimer);
+        toastTimer = window.setTimeout(() => els.toast.classList.remove('is-visible'), 2600);
+      }
+
+      function syncBodyLock() {
+        const locked = els.cartRoot.classList.contains('is-open')
+          || els.quickRoot.classList.contains('is-open')
+          || els.menu.classList.contains('is-open');
+        document.body.classList.toggle('is-locked', locked);
+      }
+
+      function openMenu() {
+        if (els.menu.classList.contains('is-open')) return;
+        els.menu.classList.add('is-open');
+        els.menu.setAttribute('aria-hidden', 'false');
+        const burger = el('burgerBtn');
+        if (burger) burger.setAttribute('aria-expanded', 'true');
+        syncBodyLock();
+        window.setTimeout(() => {
+          const closeButton = $('[data-close-menu]', els.menu);
+          if (closeButton) closeButton.focus({ preventScroll: true });
+        }, 60);
+      }
+
+      function closeMenu() {
+        if (!els.menu.classList.contains('is-open')) return;
+        els.menu.classList.remove('is-open');
+        els.menu.setAttribute('aria-hidden', 'true');
+        const burger = el('burgerBtn');
+        if (burger) burger.setAttribute('aria-expanded', 'false');
+        syncBodyLock();
+      }
+
+      function scrollToSection(id) {
+        const section = el(id);
+        if (!section) return;
+        const top = section.getBoundingClientRect().top + window.scrollY - 84;
+        window.scrollTo({ top: Math.max(0, top), behavior: 'smooth' });
+      }
+
+      function onScroll() {
+        if (!els.header) return;
+        els.header.classList.toggle('is-scrolled', window.scrollY > 8);
+      }
+
+      function initReveal() {
+        if (!('IntersectionObserver' in window)) {
+          $$('.reveal').forEach((node) => node.classList.add('is-visible'));
+          return;
+        }
+
+        revealObserver = new IntersectionObserver((entries, observer) => {
+          entries.forEach((entry) => {
+            if (!entry.isIntersecting) return;
+            entry.target.classList.add('is-visible');
+            observer.unobserve(entry.target);
+          });
+        }, { threshold: 0.08, rootMargin: '0px 0px -6% 0px' });
+
+        $$('.reveal').forEach((node) => revealObserver.observe(node));
+      }
+
+      /* ---------- events ---------- */
+      document.addEventListener('click', (event) => {
+        const target = event.target instanceof Element ? event.target : null;
+        if (!target) return;
+
+        const closeCartBtn = target.closest('[data-close-cart]');
+        if (closeCartBtn) { event.preventDefault(); closeCart(); return; }
+
+        const closeQuickBtn = target.closest('[data-close-quickview]');
+        if (closeQuickBtn) { event.preventDefault(); closeQuickView(); return; }
+
+        const closeMenuBtn = target.closest('[data-close-menu]');
+        if (closeMenuBtn) { event.preventDefault(); closeMenu(); return; }
+
+        const menuLink = target.closest('[data-menu-link]');
+        if (menuLink) { closeMenu(); return; }
+
+        const openMenuBtn = target.closest('[data-open-menu]');
+        if (openMenuBtn) { event.preventDefault(); openMenu(); return; }
+
+        const openCartBtn = target.closest('[data-open-cart]');
+        if (openCartBtn) {
+          event.preventDefault();
+          if (els.menu.classList.contains('is-open')) closeMenu();
+          openCart();
+          return;
+        }
+
+        const continueBtn = target.closest('[data-cart-continue]');
+        if (continueBtn) {
+          event.preventDefault();
+          closeCart();
+          window.setTimeout(() => scrollToSection('catalog'), 300);
+          return;
+        }
+
+        const gotoCatalogBtn = target.closest('[data-goto-catalog]');
+        if (gotoCatalogBtn) {
+          event.preventDefault();
+          state.filter = 'Все';
+          renderFilters();
+          renderCatalog();
+          window.setTimeout(() => scrollToSection('catalog'), 40);
+          return;
+        }
+
+        const openQuizBtn = target.closest('[data-open-quiz]');
+        if (openQuizBtn) {
+          event.preventDefault();
+          if (state.quizStep >= quizQuestions.length) restartQuiz();
+          scrollToSection('quiz');
+          return;
+        }
+
+        const filterBtn = target.closest('[data-filter]');
+        if (filterBtn) {
+          event.preventDefault();
+          setFilter(filterBtn.getAttribute('data-filter'));
+          return;
+        }
+
+        const qvSizeBtn = target.closest('[data-qv-size]');
+        if (qvSizeBtn && els.quickPanel.contains(qvSizeBtn)) {
+          state.quickSize = qvSizeBtn.getAttribute('data-qv-size');
+          updateQuickView();
+          return;
+        }
+
+        const qvAddBtn = target.closest('[data-qv-add]');
+        if (qvAddBtn && els.quickPanel.contains(qvAddBtn)) {
+          event.preventDefault();
+          addToCart(qvAddBtn.getAttribute('data-qv-add'), state.quickSize, 1, true);
+          return;
+        }
+
+        const quizOptionBtn = target.closest('[data-quiz-option]');
+        if (quizOptionBtn) {
+          event.preventDefault();
+          chooseQuizOption(quizOptionBtn.getAttribute('data-quiz-option'));
+          return;
+        }
+
+        const quizBackBtn = target.closest('[data-quiz-back]');
+        if (quizBackBtn) {
+          event.preventDefault();
+          if (state.quizStep > 0) {
+            state.quizStep -= 1;
+            renderQuiz();
+          }
+          return;
+        }
+
+        const quizRestartBtn = target.closest('[data-quiz-restart]');
+        if (quizRestartBtn) {
+          event.preventDefault();
+          restartQuiz();
+          return;
+        }
+
+        const quizAddBtn = target.closest('[data-quiz-add]');
+        if (quizAddBtn) {
+          event.preventDefault();
+          addToCart(quizAddBtn.getAttribute('data-quiz-add'), quizAddBtn.getAttribute('data-quiz-size') || 'M', 1, true);
+          return;
+        }
+
+        const cardSizeBtn = target.closest('[data-card-size]');
+        if (cardSizeBtn && els.grid.contains(cardSizeBtn)) {
+          const card = cardSizeBtn.closest('[data-card]');
+          if (card) setCardSize(card, cardSizeBtn.getAttribute('data-card-size'));
+          return;
+        }
+
+        const addBtn = target.closest('[data-add]');
+        if (addBtn && els.grid.contains(addBtn)) {
+          event.preventDefault();
+          const id = addBtn.getAttribute('data-add');
+          addToCart(id, cardSizes[id] || 'M');
+          flashAdded(addBtn);
+          return;
+        }
+
+        const quickBtn = target.closest('[data-quick]');
+        if (quickBtn) {
+          event.preventDefault();
+          openQuickView(quickBtn.getAttribute('data-quick'));
+          return;
+        }
+
+        const removeBtn = target.closest('[data-cart-remove]');
+        if (removeBtn && els.cartRoot.contains(removeBtn)) {
+          event.preventDefault();
+          removeCartItem(removeBtn.getAttribute('data-cart-remove'), removeBtn.getAttribute('data-remove-size'));
+          toast('Букет убран из корзины');
+          return;
+        }
+
+        const qtyBtn = target.closest('[data-qty-dir]');
+        if (qtyBtn && els.cartRoot.contains(qtyBtn)) {
+          event.preventDefault();
+          const row = qtyBtn.closest('[data-cart-row]');
+          if (!row) return;
+          const direction = parseInt(qtyBtn.getAttribute('data-qty-dir'), 10) || 0;
+          changeQty(row.getAttribute('data-cart-row'), row.getAttribute('data-row-size'), direction);
+          return;
+        }
+
+        const checkoutBtn = target.closest('[data-checkout]');
+        if (checkoutBtn) {
+          event.preventDefault();
+          checkout();
+        }
+      });
+
+      els.cartBody.addEventListener('input', (event) => {
+        const field = event.target;
+        if (!field || field.id !== 'postcardText') return;
+        state.postcard = field.value;
+        const counter = $('[data-postcard-count]', els.cartBody);
+        if (counter) counter.textContent = String(field.value.length);
+      });
+
+      els.cartBody.addEventListener('change', (event) => {
+        const field = event.target;
+        if (!field || field.id !== 'anonymousCheck') return;
+        state.anonymous = field.checked;
+      });
+
+      document.addEventListener('keydown', (event) => {
+        if (event.key !== 'Escape') return;
+        if (els.quickRoot.classList.contains('is-open')) { closeQuickView(); return; }
+        if (els.cartRoot.classList.contains('is-open')) { closeCart(); return; }
+        if (els.menu.classList.contains('is-open')) closeMenu();
+      });
+
+      window.addEventListener('scroll', onScroll, { passive: true });
+
+      /* ---------- init ---------- */
+      $$('[data-avatar]').forEach((img) => {
+        const product = byId[img.getAttribute('data-avatar')];
+        if (product) img.src = product.img;
+      });
+      renderFilters();
+      renderCatalog();
+      renderQuiz();
+      renderCart();
+      updateCartBadge(false);
+      initReveal();
+      onScroll();
+      refreshIcons();
+    })();
+  </script>
+</body>
+</html>
